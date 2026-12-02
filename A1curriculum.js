@@ -2373,18 +2373,22 @@ grammar: {
             { eng: "Map", jpn: "地図", exEng: "Look at the map.", exJpn: "地図を見てください。" },
             { eng: "Near", jpn: "近く", exEng: "It is near here.", exJpn: "それはこの近くです。" }
         ],
-        dialogue: [
+dialogue: [
             { speaker: "A", eng: "Excuse me. <span class='swappable'>Where is the train station?</span>", jpn: "すみません。駅はどこですか？" },
-            { speaker: "B", eng: "It is near the park. <span class='swappable'><i class='grammar-target'>Go</i> straight, and <i class='grammar-target'>turn</i> left.</span>", jpn: "公園の近くです。まっすぐ進んで、左に曲がってください。" },
-            { speaker: "A", eng: "Turn left?", jpn: "左に曲がるのですか？" },
-            { speaker: "B", eng: "Yes. It is on your right.", jpn: "はい。あなたの右側にあります。" },
+            { speaker: "B", eng: "It is a little far from here. First, <i class='grammar-target'>go</i> straight, and <i class='grammar-target'>go</i> across the road.</span>", jpn: "ここから少し遠いです。まず、まっすぐ進んで、道路を渡ってください。" },
+            { speaker: "A", eng: "Go across the road?", jpn: "道路を渡るのですか？" },
+            { speaker: "B", eng: "Yes. Then, <i class='grammar-target'>go</i> over the bridge, and <i class='grammar-target'>go</i> through the park.</span>", jpn: "はい。それから、橋を渡って、公園を通り抜けてください。" },
+            { speaker: "A", eng: "Okay, go through the park. What next?", jpn: "わかりました、公園を通り抜けるのですね。次はどうしますか？" },
+            { speaker: "B", eng: "After the park, <i class='grammar-target'>turn</i> left, and <i class='grammar-target'>go</i> down the stairs.</span> <span class='swappable'>It should be on your right.</span>", jpn: "公園を抜けたら、左に曲がって、階段を下りてください。右側にあるはずです" },
             { speaker: "A", eng: "Thank you very much!", jpn: "どうもありがとうございます！" }
         ],
         dialogueStructure: [
             "Get attention + Ask for location <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(声をかける ＋ 場所を尋ねる)</span>",
-            "> State general area + Give basic directions <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(大まかな場所を伝える ＋ 基本的な道順を教える)</span>",
+            "> State distance + Give first directions <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(距離感を伝える ＋ 最初の道順を教える)</span>",
             "Ask for clarification <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(確認する)</span>",
-            "> Confirm + State final location <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(肯定する ＋ 最終的な位置を伝える)</span>",
+            "> Confirm + Give next directions <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(肯定する ＋ 次の道順を教える)</span>",
+            "Confirm + Ask for the rest of the way <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(確認する ＋ 残りの道順を尋ねる)</span>",
+            "> Give final directions + State final location <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(最後の道順を教える ＋ 最終的な位置を伝える)</span>",
             "Say thank you <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(お礼を言う)</span>"
         ],
         expressions: [
@@ -2397,22 +2401,24 @@ grammar: {
                 ] 
             },
             { 
-                category: "2. Giving basic directions (基本的な道順の教え方)", 
+                category: "2. Saying where things are (物の場所を伝える)", 
                 options: [
-                    { eng: "Go straight, and turn left.", jpn: "まっすぐ進んで、左に曲がってください。" }, 
-                    { eng: "Walk down this street, and turn right.", jpn: "この道を歩いて、右に曲がってください。" }, 
-                    { eng: "Go straight ahead.", jpn: "まっすぐ進んでください。" }
+                    { eng: "It should be right in front of you.", jpn: "すぐ目の前にあるはずです。" }, 
+                    { eng: "It should be on your left / right.", jpn: "左／右にあるはずです。" }, 
+                    { eng: "It should be next to (N)", jpn: "（N）の隣にあるはずです。" }
                 ] 
             }
         ],
-        grammar: {
-            point: "Imperatives (Commands / Directions) - 命令形",
-            explanation: "We use verbs with no subject (no 'you' or 'I') at the start of a sentence to give instructions, directions, or commands. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（人に道順を教えたり、何かを指示・命令したりする時は、「命令形」を使います。命令形は、主語（「You」や「I」）を省き、動詞の原形を文の先頭に持ってくるだけで作ることができます。例えば、「You go straight（あなたはまっすぐ行きます）」から「You」を取り除いて、「Go straight（まっすぐ行ってください）」とします。「Turn right（右に曲がって）」「Walk down this street（この道を歩いて）」など、道案内において最も重要で直接的な表現です。丁寧に言いたい場合は、文の最後や最初に Please を付けます。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the verbs at the beginning of the directions: '<u>Go</u> straight' and '<u>Turn</u> left'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：道案内の最初にある動詞『<u>Go</u> straight』や『<u>Turn</u> left』に注目してください。)</span>",
+grammar: {
+            point: "Imperatives with Movement Prepositions - 命令形と移動を表す前置詞",
+            explanation: "We use verbs with no subject (no 'you' or 'I') at the start of a sentence to give directions, paired with prepositions of movement (up, down, across, over, under, through, past, into, out of) to show exact paths. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（道順を教える時は、主語（「You」や「I」）を省いて動詞の原形を文の先頭に置く「命令形」を使います。さらに、<strong>go</strong> の後ろに方向や移動を表す前置詞（<strong>straight, up, down, across, over, under, through, past, into, out of</strong>）を組み合わせることで、「〜を上がる・下りる」「〜を渡る」「〜を通り抜ける」「〜の前を通り過ぎる」「〜の中に入る・外に出る」といった具体的なルートを正確に伝えることができます。）</span>",
+            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how '<u>Go</u>' pairs with prepositions to describe the route: '<u>Go</u> across the road', '<u>Go</u> over the bridge', '<u>Go</u> through the park', and '<u>Go</u> down the stairs'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：ルートを説明するために『<u>Go</u>』が前置詞と組み合わさっている点に注目してください：『<u>Go</u> across the road（道路を渡る）』『<u>Go</u> over the bridge（橋を渡る）』『<u>Go</u> through the park（公園を通り抜ける）』『<u>Go</u> down the stairs（階段を下りる）』。)</span>",
             examples: [
-                { eng: "Go straight.", jpn: "まっすぐ進んでください。" },
-                { eng: "Turn right at the corner.", jpn: "角を右に曲がってください。" },
-                { eng: "Please look at the map.", jpn: "地図を見てください。" }
+                { eng: "Go straight, then go past the post office.", jpn: "まっすぐ進んで、それから郵便局の前を通り過ぎてください。" },
+                { eng: "Go up the hill and go over the bridge.", jpn: "坂を上って、橋を渡ってください。" },
+                { eng: "Go under the bridge and go across the road.", jpn: "橋の下をくぐって、道路を渡ってください。" },
+                { eng: "Go through the park, go into the building, and go out of the back door.", jpn: "公園を通り抜け、建物の中に入り、裏口から外に出てください。" },
+                { eng: "Go down the stairs to the platform.", jpn: "階段を下りてホームへ行ってください。" }
             ]
         },
         grammarPracticeExample: { 
@@ -2420,26 +2426,36 @@ grammar: {
             target: "Go straight ahead." 
         },
         grammarPractice: [
-            { prompt: "turn / right / at the corner" },
-            { prompt: "walk / down / this street" },
-            { prompt: "left / turn / here" },
-            { prompt: "cross / the / street" },
-            { prompt: "look / at / the map" }
+            { prompt: "over / the / go / bridge" },
+            { prompt: "across / road / the / go" },
+            { prompt: "go / the / park / through" },
+            { prompt: "down / stairs / go / the" },
+            { prompt: "past / the / bank / go" },
+            { prompt: "up / the / go / hill" },
+            { prompt: "under / go / the / bridge" },
+            { prompt: "into / go / the / station" },
+            { prompt: "out of / exit / the / go" }
         ],
         clickingGames: [
-            { prompt: "ホテルはどこですか？", target: "Where is the hotel?", words: ["Where", "is", "the", "hotel?"] },
-            { prompt: "まっすぐ進んで、左に曲がってください。", target: "Go straight, and turn left.", words: ["Go", "straight,", "and", "turn", "left."] },
-            { prompt: "駅にはどうやって行けばいいですか？", target: "How do I get to the train station?", words: ["How", "do", "I", "get", "to", "the", "train", "station?"] },
-            { prompt: "この道を歩いて、右に曲がってください。", target: "Walk down this street, and turn right.", words: ["Walk", "down", "this", "street,", "and", "turn", "right."] },
-            { prompt: "まっすぐ進んでください。", target: "Go straight ahead.", words: ["Go", "straight", "ahead."] }
+            { prompt: "まっすぐ進んで、道路を渡ってください。", target: "Go straight, and go across the road.", words: ["Go", "straight,", "and", "go", "across", "the", "road."] },
+            { prompt: "橋を渡って、公園を通り抜けてください。", target: "Go over the bridge, and go through the park.", words: ["Go", "over", "the", "bridge,", "and", "go", "through", "the", "park."] },
+            { prompt: "階段を下りて、駅の中に入ってください。", target: "Go down the stairs, and go into the station.", words: ["Go", "down", "the", "stairs,", "and", "go", "into", "the", "station."] },
+            { prompt: "坂を上って、郵便局の前を通り過ぎてください。", target: "Go up the hill, and go past the post office.", words: ["Go", "up", "the", "hill,", "and", "go", "past", "the", "post", "office."] },
+            { prompt: "橋の下をくぐって、出口から外に出てください。", target: "Go under the bridge, and go out of the exit.", words: ["Go", "under", "the", "bridge,", "and", "go", "out", "of", "the", "exit."] }
         ],
         dropdownGames: [
-            { before: "Where", options: ["is", "am", "are"], answer: "is", after: " the train station?" },
-            { before: "", options: ["Go", "Going", "Goes"], answer: "Go", after: " straight for two blocks." },
-            { before: "Turn", options: ["left", "straight", "near"], answer: "left", after: " at the corner." },
-            { before: "How do I get", options: ["to", "for", "at"], answer: "to", after: " the airport?" },
-            { before: "Walk", options: ["down", "under", "over"], answer: "down", after: " this street." }
+            { before: "Go", options: ["over", "into", "out of"], answer: "over", after: " the bridge to cross the river." },
+            { before: "Go", options: ["through", "up", "down"], answer: "through", after: " the park to get to the other side." },
+            { before: "Go", options: ["across", "past", "under"], answer: "across", after: " the road at the crosswalk." },
+            { before: "Go", options: ["past", "into", "through"], answer: "past", after: " the convenience store; don't stop there." },
+            { before: "Go", options: ["down", "over", "across"], answer: "down", after: " the stairs to the subway." },
+            { before: "Go", options: ["up", "under", "out of"], answer: "up", after: " the stairs to the second floor." },
+            { before: "Go", options: ["under", "over", "into"], answer: "under", after: " the tunnel and continue straight." },
+            { before: "Go", options: ["into", "out of", "across"], answer: "into", after: " the building through the front door." },
+            { before: "Go", options: ["out of", "into", "over"], answer: "out of", after: " the north exit and turn left." },
+            { before: "Go", options: ["straight", "past", "under"], answer: "straight", after: " ahead for two blocks." }
         ],
+        
         roleplay: {
             a: "You are a tourist. Ask a local person for directions to the hotel. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは観光客です。地元の人にホテルまでの道順を尋ねてください。)</span>",
             b: "You are a local person. Give the tourist directions to the hotel. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(地元の人の役です。観光客にホテルまでの道順を教えてください。)</span>"
@@ -2502,8 +2518,8 @@ grammar: {
         ],
         dialogue: [
             { speaker: "A", eng: "Excuse me, <span class='swappable'>how do I get to Shibuya station?</span>", jpn: "すみません、渋谷駅にはどう行けばいいですか？" },
-            { speaker: "B", eng: "<span class='swappable'><i class='grammar-target'>First</i>, take the Yamanote Line</span> from platform 2.", jpn: "最初に、2番線から山手線に乗ってください。" },
-            { speaker: "A", eng: "Do I need to transfer?", jpn: "乗り換えは必要ですか？" },
+            { speaker: "B", eng: "<i class='grammar-target'>First</i>, take the Yamanote Line</span> from platform 2.", jpn: "最初に、2番線から山手線に乗ってください。" },
+            { speaker: "A", eng: "<span class='swappable'>Do I need to transfer?</span>", jpn: "乗り換えは必要ですか？" },
             { speaker: "B", eng: "Yes, <i class='grammar-target'>then</i> transfer at Shinjuku station.", jpn: "はい、それから新宿駅で乗り換えてください。" },
             { speaker: "A", eng: "Where do I get off?", jpn: "どこで降りればいいですか？" },
             { speaker: "B", eng: "<i class='grammar-target'>Finally</i>, get off at the next stop.", jpn: "最後に、次の駅で降りてください。" }
@@ -2520,17 +2536,17 @@ grammar: {
             { 
                 category: "1. Asking the way (行き方を尋ねる)", 
                 options: [
-                    { eng: "How do I get to Shibuya station?", jpn: "渋谷駅にはどう行けばいいですか？" }, 
-                    { eng: "Does this train go to Tokyo?", jpn: "この電車は東京に行きますか？" }, 
-                    { eng: "Which line should I take?", jpn: "どの路線に乗ればいいですか？" }
+                    { eng: "Can you tell me how do I get to Shibuya station?", jpn: "渋谷駅への行き方を教えていただけますか？" }, 
+                    { eng: "What's the best way to get to Shibuya Station?", jpn: "渋谷駅へ行くには、どのような方法がベストですか？" }, 
+                    { eng: "I want to go to Shibuya Station. Which line should I take?", jpn: "渋谷駅に行きたいのですが、どの路線に乗ればいいですか？" }
                 ] 
             },
             { 
-                category: "2. Sequencing steps (手順を順序立てて伝える)", 
+                category: "2. Asking about train transfers (列車の乗り継ぎについてのお問い合わせ)", 
                 options: [
-                    { eng: "First, take the Yamanote Line.", jpn: "最初に、山手線に乗ってください。" }, 
-                    { eng: "Then, transfer at Shinjuku.", jpn: "それから、新宿で乗り換えてください。" }, 
-                    { eng: "Finally, get off at the next stop.", jpn: "最後に、次の駅で降りてください。" }
+                    { eng: "Do I have to change trains?", jpn: "乗り換えが必要ですか？" }, 
+                    { eng: "Do I have to transfer?", jpn: "乗り換えが必要ですか？" }, 
+                    { eng: "Do I have to switch trains?", jpn: "乗り換えが必要ですか？" }
                 ] 
             }
         ],
@@ -2629,37 +2645,41 @@ grammar: {
             { eng: "Beautiful", jpn: "美しい", exEng: "She is beautiful.", exJpn: "彼女は美しいです。" },
             { eng: "Describe", jpn: "説明する / 描写する", exEng: "Describe your house.", exJpn: "あなたの家を描写してください。" }
         ],
-        dialogue: [
-            { speaker: "A", eng: "Your new apartment is nice! <span class='swappable'>Do you have <i class='grammar-target'>many</i> plants?</span>", jpn: "あなたの新しいアパートは素敵ですね！観葉植物はたくさんありますか？" },
-            { speaker: "B", eng: "Yes, I have <i class='grammar-target'>some</i> plants in the living room.", jpn: "はい、リビングにいくつか植物があります。" },
-            { speaker: "A", eng: "That's lovely. Are there <i class='grammar-target'>any</i> paintings on the wall?", jpn: "それは素晴らしいですね。壁に絵画はありますか？" },
-            { speaker: "B", eng: "<span class='swappable'>There are <i class='grammar-target'>a few</i> paintings.</span> But I want more.", jpn: "少し（2〜3枚）絵画があります。でももっと欲しいです。" },
-            { speaker: "A", eng: "I see. Do you have <i class='grammar-target'>many</i> books?", jpn: "なるほど。本はたくさんありますか？" },
-            { speaker: "B", eng: "No, I don't have <i class='grammar-target'>many</i> books. I usually read on my tablet.", jpn: "いいえ、本はあまり持っていません。普段はタブレットで読みます。" }
+dialogue: [
+            { speaker: "A", eng: "<span class='swappable'>Your new place looks great!</span>", jpn: "新しい部屋、すごく素敵だね！" },
+            { speaker: "B", eng: "Thanks! <span class='swappable'>Please make yourself at home.</span>", jpn: "ありがとう！どうぞ気兼ねなくくつろいでね。" },
+            { speaker: "A", eng: "I love that fern by the window. Do you have <i class='grammar-target'>many</i> plants?", jpn: "窓際のシダ植物、いいね。観葉植物はたくさん持っているの？" },
+            { speaker: "B", eng: "Yeah, I have <i class='grammar-target'>some</i> plants on the balcony, too.", jpn: "うん、ベランダにもいくつか植物があるよ。" },
+            { speaker: "A", eng: "Nice. The walls look a little bare—do you have <i class='grammar-target'>any</i> paintings to hang up?", jpn: "いいね。壁が少し寂しいけど、飾る用の絵とかはあるの？" },
+            { speaker: "B", eng: "I have <i class='grammar-target'>a few</i> paintings in boxes, actually. I just haven't hung them yet.", jpn: "実は箱の中に2〜3枚絵があるんだ。まだ飾れていないだけなんだよね。" },
+            { speaker: "A", eng: "Gotcha. What about a bookshelf—do you have <i class='grammar-target'>many</i> books?", jpn: "なるほどね。本棚はどう？本はたくさん持っているの？" },
+            { speaker: "B", eng: "No, I don't have <i class='grammar-target'>many</i> books. I usually just read on my tablet.", jpn: "いや、本はあまり持っていないんだ。普段はタブレットで読むから。" }
         ],
         dialogueStructure: [
-            "Compliment + Ask about large quantities <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(褒める ＋ たくさんの量があるか尋ねる)</span>",
-            "> Agree + Express a moderate amount <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 中くらいの量を伝える)</span>",
-            "React + Ask about existence (any) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 存在するかどうか尋ねる)</span>",
-            "> Express a small amount (a few) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(少しの量を伝える)</span>",
-            "React + Ask about collections <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ コレクションについて尋ねる)</span>",
-            "> Express a small/zero amount negatively <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(多くないことを否定形で伝える)</span>"
+            "Compliment the apartment <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(部屋を褒める)</span>",
+            "> Thank + Invite to relax <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(お礼を言う ＋ くつろぐよう促す)</span>",
+            "Notice a detail + Ask about large quantities (many) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(目についたものを褒める ＋ たくさんの量があるか尋ねる)</span>",
+            "> Agree + Express a moderate amount (some) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ ある程度の量を伝える)</span>",
+            "React + Note what's missing + Ask about existence (any) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 足りないものに気づく ＋ あるかどうか尋ねる)</span>",
+            "> Express a small amount (a few) + Give context <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(少しの量を伝える ＋ 状況を補足する)</span>",
+            "Acknowledge + Pivot topic + Ask about collections (many) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(納得する ＋ 話題を変える ＋ コレクションについて尋ねる)</span>",
+            "> Express a small amount negatively (not many) + Explain why <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(多くないことを否定形で伝える ＋ 理由を説明する)</span>"
         ],
         expressions: [
             { 
-                category: "1. Asking about quantities (物の量を尋ねる)", 
+                category: "1. Giving compliments (褒めること)", 
                 options: [
-                    { eng: "Do you have many plants?", jpn: "植物はたくさんありますか？" }, 
-                    { eng: "Do you have many books?", jpn: "本はたくさんありますか？" }, 
-                    { eng: "Are there any paintings?", jpn: "絵画は（少しでも）ありますか？" }
+                    { eng: "I really like your (N)", jpn: "あなたの（N）が本当に好きです" }, 
+                    { eng: "Your (N) looks (adjective)", jpn: "あなたの（N）は（形容詞）です" }, 
+                    { eng: "You have a (adjective) (N)", jpn: "あなたには（形容詞）（名詞）があります" }
                 ] 
             },
             { 
-                category: "2. Expressing amounts (物の量を伝える)", 
+                category: "2. Getting someone to relax (誰かをリラックスさせる)", 
                 options: [
-                    { eng: "I have some plants.", jpn: "植物をいくつか持っています。" }, 
-                    { eng: "There are a few paintings.", jpn: "絵画が2〜3枚あります。" }, 
-                    { eng: "I don't have many books.", jpn: "本はあまり持っていません。" }
+                    { eng: "Please have a seat.", jpn: "どうぞおかけください。" }, 
+                    { eng: "Make yourself at home", jpn: "どうぞくつろいでください。" }, 
+                    { eng: "Make yourself comfortable.", jpn: "どうぞくつろいでください。" }
                 ] 
             }
         ],
@@ -2674,15 +2694,15 @@ grammar: {
             ]
         },
         grammarPracticeExample: { 
-            prompt: "Do you have (plants)? (large amount / question)", 
+            prompt: "(plants) (large amount / question)", 
             target: "Do you have many plants?" 
         },
         grammarPractice: [
-            { prompt: "I have (books). (moderate amount / affirmative)" },
-            { prompt: "There are (paintings). (small amount / affirmative)" },
-            { prompt: "Are there (chairs)? (existence / question)" },
-            { prompt: "I don't have (shelves). (large amount / negative)" },
-            { prompt: "We don't have (windows). (existence / negative)" }
+            { prompt: "(books) (moderate amount / affirmative)" },
+            { prompt: "(paintings) (small amount / affirmative)" },
+            { prompt: "(chairs) (existence / question)" },
+            { prompt: "(shelves) (large amount / negative)" },
+            { prompt: "(windows) (existence / negative)" }
         ],
         clickingGames: [
             { prompt: "観葉植物はたくさんありますか？", target: "Do you have many plants?", words: ["Do", "you", "have", "many", "plants?"] },
@@ -2699,7 +2719,7 @@ grammar: {
             { before: "Are there", options: ["any", "a few", "some"], answer: "any", after: " windows in your bedroom?" }
         ],
         roleplay: {
-            a: "Ask your partner what is in their living room. Ask if they have 'many' plants or 'any' paintings. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーのリビングに何があるか尋ねてください。『many』を使って植物について、または『any』を使って絵画について尋ねてください。)</span>",
+            a: "Ask your partner what is in the different rooms of their house. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに、家の各部屋には何があるか聞いてみてください。)</span>",
             b: "Answer using quantifiers (some, a few, not many, not any). Then ask your partner a question about their house. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(数量詞（some, a few, not many, not any）を使って答えてください。その後、パートナーの家について質問してください。)</span>"
         },
         homework: {
@@ -2758,37 +2778,72 @@ grammar: {
             { eng: "Hungry", jpn: "お腹が空いた", exEng: "I am hungry.", exJpn: "お腹が空きました。" },
             { eng: "Buy", jpn: "買う", exEng: "I need to buy food.", exJpn: "食べ物を買う必要があります。" }
         ],
-        dialogue: [
-            { speaker: "A", eng: "I am hungry. <span class='swappable'>Do we have <i class='grammar-target'>much</i> rice?</span>", jpn: "お腹が空きました。お米はたくさんありますか？" },
-            { speaker: "B", eng: "No, we don't have <i class='grammar-target'>much</i> rice. We need to buy more.", jpn: "いいえ、お米はあまりありません。もっと買う必要があります。" },
-            { speaker: "A", eng: "Oh, okay. <span class='swappable'>Is there <i class='grammar-target'>any</i> cheese in the fridge?</span>", jpn: "ああ、わかりました。冷蔵庫にチーズはありますか？" },
-            { speaker: "B", eng: "Yes, there is <i class='grammar-target'>a little</i> cheese.", jpn: "はい、少しチーズがあります。" },
-            { speaker: "A", eng: "Great. Do we have <i class='grammar-target'>any</i> milk?", jpn: "素晴らしい。牛乳はありますか？" },
-            { speaker: "B", eng: "Yes, we have <i class='grammar-target'>a lot of</i> milk. I bought some yesterday.", jpn: "はい、牛乳はたくさんあります。昨日いくつか買いました。" }
-        ],
-        dialogueStructure: [
-            "State feeling + Ask about large quantities <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(気分を伝える ＋ たくさんの量があるか尋ねる)</span>",
-            "> Express a small amount negatively + State action <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(多くないことを伝える ＋ アクションを述べる)</span>",
-            "Acknowledge + Ask about existence (any) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 存在を尋ねる)</span>",
-            "> Express a small amount positively <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(少しの量があることを伝える)</span>",
-            "React + Ask about other items <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 他のアイテムについて尋ねる)</span>",
-            "> Express a large amount + Add detail <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(たくさんの量があることを伝える ＋ 詳細を加える)</span>"
-        ],
-        expressions: [
+dialogue: [
+    { 
+        speaker: "A", 
+        eng: "<span class='swappable'>I'm starving—mind if I make a snack?</span>", 
+        jpn: "お腹ペコペコなんだけど、ちょっと軽食を作ってもいい？" 
+    },
+    { 
+        speaker: "B", 
+        eng: "<span class='swappable'>Not at all, go right ahead.</span>", 
+        jpn: "全然いいよ、どうぞ作って。" 
+    },
+    { 
+        speaker: "A", 
+        eng: "Thanks! Do we have <i class='grammar-target'>much</i> bread left?", 
+        jpn: "ありがとう！パンってまだ結構残ってる？" 
+    },
+    { 
+        speaker: "B", 
+        eng: "Not really, we don't have <i class='grammar-target'>much</i>. I need to pick up a loaf later.", 
+        jpn: "ううん、あまりないんだ。後で1斤買ってこないと。" 
+    },
+    { 
+        speaker: "A", 
+        eng: "Got it. Is there <i class='grammar-target'>any</i> cheese in the fridge?</span>", 
+        jpn: "わかった。冷蔵庫にチーズはある？" 
+    },
+    { 
+        speaker: "B", 
+        eng: "Yeah, there's <i class='grammar-target'>a little</i> left—enough for a sandwich.", 
+        jpn: "うん、少しだけ残ってるよ。サンドイッチ1つ分くらいならある。" 
+    },
+    { 
+        speaker: "A", 
+        eng: "Nice. What about butter—do we have <i class='grammar-target'>any</i>?", 
+        jpn: "いいね。バターはどう？ある？" 
+    },
+    { 
+        speaker: "B", 
+        eng: "Yeah, we have <i class='grammar-target'>a lot of</i> butter. I just bought a pack yesterday.", 
+        jpn: "うん、バターならたくさんあるよ。昨日1箱買ってきたばかりだから。" 
+    }
+],
+dialogueStructure: [
+    "State hunger + Ask for permission <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(空腹を伝える ＋ 許可を求める)</span>",
+    "> Grant permission warmly <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(快く許可を出す)</span>",
+    "Thank + Ask about ingredient quantity <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(お礼を言う ＋ 材料の量を尋ねる)</span>",
+    "> Express a small amount negatively + State shopping plan <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(あまりないことを伝える ＋ 買い物の予定を述べる)</span>",
+    "Acknowledge + Ask about another ingredient (any) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 別の材料があるか尋ねる)</span>",
+    "> Express a small amount positively + Confirm usability <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(少しあることを伝える ＋ 使える量か補足する)</span>",
+    "React + Check final ingredient <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 最後の材料を確認する)</span>",
+    "> Express a large amount + Add purchase detail <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(たくさんあることを伝える ＋ 購入した詳細を加える)</span>"
+],        expressions: [
             { 
-                category: "1. Asking about quantities (物の量を尋ねる)", 
+                category: "1. Saying you are hungry (「お腹が空いた」と言う)", 
                 options: [
-                    { eng: "Do we have much rice?", jpn: "お米はたくさんありますか？" }, 
-                    { eng: "Is there any cheese in the fridge?", jpn: "冷蔵庫にチーズはありますか？" }, 
-                    { eng: "Do we have any milk?", jpn: "牛乳はありますか？" }
+                    { eng: "I'm super hungry.", jpn: "お腹がペコペコだ" }, 
+                    { eng: "I'm a little peckish", jpn: "ちょっと小腹が空いたな" }, 
+                    { eng: "My stomach is growling", jpn: "お腹が鳴ってるんだけど。" }
                 ] 
             },
             { 
-                category: "2. Expressing amounts (物の量を伝える)", 
-                options: [
-                    { eng: "We don't have much rice.", jpn: "お米はあまりありません。" }, 
-                    { eng: "There is a little cheese.", jpn: "少しチーズがあります。" }, 
-                    { eng: "We have a lot of milk.", jpn: "牛乳はたくさんあります。" }
+category: "2. Giving someone permission (許可を出す)", 
+options: [
+    { eng: "No problem at all, go for it.", jpn: "全然問題ないよ、どうぞ作って。" }, 
+    { eng: "Nope, go right ahead.", jpn: "ううん、全然いいよ、どうぞ。" }, 
+    { eng: "Sure, knock yourself out!", jpn: "もちろん、好きなだけ作ってよ！" }
                 ] 
             }
         ],
@@ -2803,15 +2858,15 @@ grammar: {
             ]
         },
         grammarPracticeExample: { 
-            prompt: "We have (milk). (large amount / affirmative)", 
+            prompt: "(milk) (large amount / affirmative)", 
             target: "We have a lot of milk." 
         },
         grammarPractice: [
-            { prompt: "Do we have (rice)? (large amount / question)" },
-            { prompt: "There is (cheese). (small amount / affirmative)" },
-            { prompt: "I have (bread). (moderate amount / affirmative)" },
-            { prompt: "We don't have (water). (large amount / negative)" },
-            { prompt: "Is there (soup)? (existence / question)" }
+            { prompt: "(rice) (large amount / question)" },
+            { prompt: "(cheese) (small amount / affirmative)" },
+            { prompt: "(bread) (moderate amount / affirmative)" },
+            { prompt: "(water) (large amount / negative)" },
+            { prompt: "(soup) (existence / question)" }
         ],
         clickingGames: [
             { prompt: "お米はたくさんありますか？", target: "Do we have much rice?", words: ["Do", "we", "have", "much", "rice?"] },
@@ -2828,8 +2883,8 @@ grammar: {
             { before: "Do you drink", options: ["much", "many", "a few"], answer: "much", after: " juice in the morning?" }
         ],
         roleplay: {
-            a: "You are cooking dinner. Ask your partner if there is 'much' rice in the kitchen, and if there is 'any' meat in the fridge. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは夕食を作っています。パートナーに、キッチンにお米が「たくさん」あるか、冷蔵庫に肉が「少しでも」あるか尋ねてください。)</span>",
-            b: "Answer your partner. Tell them there isn't 'much' rice, but there is 'a lot of' meat. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに答えてください。お米は「あまり」ないが、肉は「たくさん」あると伝えてください。)</span>"
+            a: "You are cooking dinner. Ask your partner about the necessary ingrediants. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは夕食を作っています。パートナーに、必要な食材について聞いてみてください。)</span>",
+            b: "Answer your partner.  <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに答えてください。)</span>"
         },
         homework: {
             vocab: [
@@ -2886,49 +2941,58 @@ grammar: {
             { eng: "Water", jpn: "水", exEng: "Drink water.", exJpn: "水を飲んでください。" },
             { eng: "Bread", jpn: "パン", exEng: "I eat bread.", exJpn: "私はパンを食べます。" },
             { eng: "Recipe", jpn: "レシピ / 作り方", exEng: "Follow the recipe.", exJpn: "レシピに従ってください。" }
-        ],
+],
         dialogue: [
-            { speaker: "A", eng: "Let's make the shopping list. What do we need first?", jpn: "買い物リストを作りましょう。まず何が必要ですか？" },
-            { speaker: "B", eng: "<span class='swappable'>We need <i class='grammar-target'>200 grams of</i> flour.</span>", jpn: "小麦粉が200グラム必要です。" },
-            { speaker: "A", eng: "Okay. Do we need any butter?", jpn: "わかりました。バターは必要ですか？" },
-            { speaker: "B", eng: "Yes, please buy <i class='grammar-target'>a tub of</i> butter.", jpn: "はい、バターを1パック買ってください。" },
-            { speaker: "A", eng: "Got it. What else do we need?", jpn: "了解しました。他には何が必要ですか？" },
-            { speaker: "B", eng: "<span class='swappable'>We need <i class='grammar-target'>a bottle of</i> water.</span> Let's go!", jpn: "水を1本（1ボトル）必要です。行きましょう！" }
+            { speaker: "A", eng: "Let's make a shopping list before we go. What do we need first?", jpn: "出かける前に買い物リストを作りましょう。まず何が必要ですか？" },
+            { speaker: "B", eng: "We need <i class='grammar-target'>200 grams of</i> flour</span> for the pancakes.", jpn: "パンケーキ用に小麦粉が200グラム必要です。" },
+            { speaker: "A", eng: "Okay, I'll write that down. How about butter?", jpn: "わかりました、メモしておきます。バターは" },
+            { speaker: "B", eng: "We only have a little left. Please buy <i class='grammar-target'>a tub of</i> butter.", jpn: "もう少ししか残っていません。バターを1パック買ってください。" },
+            { speaker: "A", eng: "Got it. How about drinks? Should we grab some juice?", jpn: "了解しました。飲み物はどうですか？ジュースも買いましょうか？" },
+            { speaker: "B", eng: "<span class='swappable'>Good idea! </span>Let's get <i class='grammar-target'>a carton of</i> orange juice and <i class='grammar-target'>a bottle of</i> water</span>.", jpn: "いいですね！オレンジジュース1パックと水1本を買いましょう。" },
+            { speaker: "A", eng: "Sounds good. What else do we need for breakfast?", jpn: "いいですね。朝食には他に何が必要ですか？" },
+            { speaker: "B", eng: "Could you also grab <i class='grammar-target'>a loaf of</i> bread and <i class='grammar-target'>a jar of</i> jam?", jpn: "食パン1斤とジャム1瓶も取ってきてもらえますか？" },
+            { speaker: "A", eng: "Sure thing. That looks like everything—<span class='swappable'>let's head out!</span>", jpn: "もちろんです。これで全部みたいですね——出発しましょう！" }
         ],
         dialogueStructure: [
             "Propose action + Ask for the first item <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(行動を提案する ＋ 最初のアイテムを尋ねる)</span>",
-            "> State exact weights <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(正確な重さを伝える)</span>",
-            "Acknowledge + Ask about specific items <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 特定のアイテムについて尋ねる)</span>",
-            "> Agree + Request containers/shapes <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 容器や形を指定して頼む)</span>",
-            "Acknowledge + Ask for further items <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 他に何が必要か尋ねる)</span>",
-            "> State volumes/pieces + Say let's go <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(体積や個数を伝える ＋ 行こうと言う)</span>"
+            "> State exact weights + Give a reason <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(正確な重さを伝える ＋ 理由を添える)</span>",
+            "Acknowledge + Check existing stock <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 在庫があるか確認する)</span>",
+            "> Report low stock + Request containers <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(在庫切れを伝える ＋ 容器を指定して頼む)</span>",
+            "Acknowledge + Suggest a category <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 別のカテゴリーを提案する)</span>",
+            "> Agree enthusiastically + State containers/volumes <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(賛成する ＋ 容器や量を伝える)</span>",
+            "Confirm + Ask for further items <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(納得する ＋ 他に何が必要か尋ねる)</span>",
+            "> Make a polite request using shapes/containers <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(形や容器を使って丁寧に頼む)</span>",
+            "Accept + Wrap up the conversation <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(引き受ける ＋ 会話を締めくくる)</span>"
         ],
         expressions: [
-            { 
-                category: "1. Stating exact weights/volumes (正確な重さや体積を伝える)", 
+            { category: "1. Agreeing with a suggestion / Saying \"Good idea!\" (提案に賛成する・「いいですね！」の言い換え)", 
                 options: [
-                    { eng: "We need 200 grams of flour.", jpn: "小麦粉が200グラム必要です。" }, 
-                    { eng: "We need a bottle of water.", jpn: "ボトル1本の水が必要です。" }, 
-                    { eng: "We need a cup of milk.", jpn: "カップ1杯の牛乳が必要です。" }
+                    { eng: "Good idea!", jpn: "いいですね！（いいアイデアですね！）" }, 
+                    { eng: "Sounds great!", jpn: "とても良さそうですね！（賛成です！）" }, 
+                    { eng: "That's a great idea!", jpn: "それは素晴らしいアイデアですね！" },
                 ] 
             },
             { 
-                category: "2. Requesting containers/shapes (容器や形を指定して頼む)", 
+     category: "2. Wrapping up & heading out (会話を締めくくる・出発する)", 
                 options: [
-                    { eng: "Please buy a tub of butter.", jpn: "バターを1パック買ってください。" }, 
-                    { eng: "Please buy a loaf of bread.", jpn: "パンを1塊買ってください。" }, 
-                    { eng: "Please buy a slice of pizza.", jpn: "ピザを1切れ買ってください。" }
+                    { eng: "Let's head out!", jpn: "出発しましょう！" }, 
+                    { eng: "Let's get going!", jpn: "そろそろ行きましょう！" },      
+                    { eng: "Let's take off!", jpn: "出発しましょう！（出よう！）" }
                 ] 
             }
         ],
-        grammar: {
+grammar: {
             point: "Counters for Uncountable Nouns - 不可算名詞を数える単位",
-            explanation: "Uncountable nouns (like water, bread, butter, or flour) cannot be counted directly (we cannot say 'two breads'). Instead, we use 'counters' or measure words to specify the amount or container.<br>• <strong>[Number / A]</strong> + <strong>[Counter]</strong> + <strong>of</strong> + <strong>[Noun]</strong><br>• Weight/Volume: <em>200 grams of</em> flour / <em>a liter of</em> water<br>• Containers: <em>a tub of</em> butter / <em>a bottle of</em> juice<br>• Shapes: <em>a loaf of</em> bread / <em>a slice of</em> pizza<br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（水、パン、バター、小麦粉などの不可算名詞（数えられない名詞）は、直接数字をつけて「two breads（2つのパン）」のように数えることができません。代わりに、日本語の「〜杯」「〜グラム」「〜切れ」に当たる「カウンター（単位・容器）」を使って量を指定します。この時、単位と名詞を繋ぐために必ず <strong>of</strong> を使います。<br>・<strong>重さ/体積：</strong> 200 grams of flour（200グラムの小麦粉）、a liter of water（1リットルの水）<br>・<strong>容器：</strong> a tub of butter（1パックのバター）、a bottle of juice（1本のジュース）<br>・<strong>形：</strong> a loaf of bread（1塊の食パン）、a slice of pizza（1切れのピザ）<br>料理のレシピや買い物リストを作る時に必須となる表現です。）</span>",
+            explanation: "Uncountable nouns (like water, bread, butter, or flour) cannot be counted directly (we cannot say 'two breads'). Instead, we use 'counters' or measure words to specify the amount, container, or shape.<br>• <strong>[Number / A]</strong> + <strong>[Counter]</strong> + <strong>of</strong> + <strong>[Noun]</strong><br>• <strong>Weight & Volume:</strong> <em>200 grams of</em> flour / <em>a liter of</em> water / <em>a kilo of</em> sugar / <em>a tablespoon of</em> oil<br>• <strong>Containers:</strong> <em>a tub of</em> butter / <em>a bottle of</em> juice / <em>a cup of</em> coffee / <em>a glass of</em> milk / <em>a carton of</em> orange juice / <em>a can of</em> soup / <em>a jar of</em> jam / <em>a bag of</em> rice / <em>a box of</em> cereal<br>• <strong>Shapes & Portions:</strong> <em>a loaf of</em> bread / <em>a slice of</em> pizza / <em>a piece of</em> cake (or advice/paper) / <em>a bar of</em> chocolate (or soap) / <em>a bowl of</em> soup (or rice) / <em>a drop of</em> water<br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（水、パン、バター、小麦粉などの不可算名詞（数えられない名詞）は、直接数字をつけて「two breads（2つのパン）」のように数えることができません。代わりに、日本語の「〜杯」「〜グラム」「〜切れ」に当たる「カウンター（単位・容器）」を使って量を指定します。この時、単位と名詞を繋ぐために必ず <strong>of</strong> を使います。<br>・<strong>重さ/体積：</strong> 200 grams of flour（200gの小麦粉）、a liter of water（1Lの水）、a kilo of sugar（1kgの砂糖）、a tablespoon of oil（大さじ1の油）<br>・<strong>容器：</strong> a tub of butter（1パックのバター）、a bottle of juice（1本のジュース）、a cup of coffee（1杯のコーヒー）、a glass of milk（グラス1杯の牛乳）、a carton of orange juice（1パックのオレンジジュース）、a can of soup（1缶のスープ）、a jar of jam（1瓶のジャム）、a bag of rice（1袋の米）、a box of cereal（1箱のシリアル）<br>・<strong>形/分量：</strong> a loaf of bread（1斤の食パン）、a slice of pizza（1切れのピザ）、a piece of cake / advice / paper（1切れのケーキ / 1つのアドバイス / 1枚の紙）、a bar of chocolate / soap（板チョコ1枚 / 石鹸1個）、a bowl of soup / rice（ボウル・お茶碗1杯のスープ / ご飯）、a drop of water（1滴の水）<br>料理のレシピや買い物リストを作る時に必須となる表現です。）</span>",
             inDialogue: "<strong>Usage in Dialogue:</strong> Notice the pattern: '200 grams <u>of</u> flour', 'a tub <u>of</u> butter', and 'a bottle <u>of</u> water'. The word 'of' connects the counter to the food. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『200 grams <u>of</u> flour』『a tub <u>of</u> butter』『a bottle <u>of</u> water』というパターンに注目してください。『of』という単語が、単位と食べ物を繋いでいます。)</span>",
             examples: [
                 { eng: "Can I have a cup of coffee?", jpn: "コーヒーを1杯いただけますか？" },
                 { eng: "She ate two slices of bread for breakfast.", jpn: "彼女は朝食にパンを2切れ食べました。" },
-                { eng: "We need three liters of water for the trip.", jpn: "旅行には3リットルの水が必要です。" }
+                { eng: "We need three liters of water for the trip.", jpn: "旅行には3リットルの水が必要です。" },
+                { eng: "Please pick up a carton of milk and a jar of jam.", jpn: "牛乳1パックとジャム1瓶を買ってきてください。" },
+                { eng: "He gave me a good piece of advice.", jpn: "彼は私に良いアドバイスを1つくれました。" },
+                { eng: "Add two tablespoons of olive oil to the pan.", jpn: "フライパンにオリーブオイルを大さじ2杯加えてください。" },
+                { eng: "I bought a bar of chocolate and a bag of rice.", jpn: "板チョコ1枚とお米1袋を買いました。" }
             ]
         },
         grammarPracticeExample: { 
@@ -2941,6 +3005,7 @@ grammar: {
             { prompt: "She bought (bottle / water)." },
             { prompt: "He ate (slice / pizza)." },
             { prompt: "They need (loaf / bread)." }
+        
         ],
         clickingGames: [
             { prompt: "小麦粉が200グラム必要です。", target: "We need 200 grams of flour.", words: ["We", "need", "200", "grams", "of", "flour."] },
@@ -2957,8 +3022,8 @@ grammar: {
             { before: "Can you pass me that", options: ["bottle", "slice", "loaf"], answer: "bottle", after: " of olive oil?" }
         ],
         roleplay: {
-            a: "You are making a cake. Ask your partner to go to the store. Tell them to buy '200 grams of sugar' and 'a carton of milk'. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはケーキを作っています。パートナーに買い物に行くよう頼んでください。『200グラムの砂糖』と『1パックの牛乳』を買うように伝えてください。)</span>",
-            b: "Agree to go. Ask if you should also buy 'a tub of butter' or 'a bottle of water'. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(行くことに同意してください。『1パックのバター』や『1ボトルの水』も買うべきか尋ねてください。)</span>"
+            a: "You are making a cake. Ask your partner to go to the store. Tell them what ingrediants to buy. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはケーキを作っています。パートナーに店へ行ってきてもらってください。どんな材料を買ってくるべきか、伝えてください。。)</span>",
+            b: "Agree to go. Confirm the shopping list. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(行くことに同意する。買い物リストを確認する。)</span>"
         },
         homework: {
             vocab: [
@@ -3015,46 +3080,58 @@ grammar: {
             { eng: "Love", jpn: "愛している / 大好き", exEng: "I love music.", exJpn: "私は音楽が大好きです。" },
             { eng: "Hate", jpn: "嫌い", exEng: "I hate spiders.", exJpn: "私はクモが嫌いです。" }
         ],
-        dialogue: [
-            { speaker: "A", eng: "<span class='swappable'>Do you like <i class='grammar-target'>dogs</i>?</span>", jpn: "犬は好きですか？" },
-            { speaker: "B", eng: "Yes, I love <i class='grammar-target'>dogs</i>. But <i class='grammar-target'>cats</i> are my favorite animals.", jpn: "はい、犬は大好きです。でも、猫が私の一番好きな動物です。" },
-            { speaker: "A", eng: "I agree. <span class='swappable'><i class='grammar-target'>Animals</i> are very important for people.</span>", jpn: "同感です。動物は人々にとってとても大切です。" },
-            { speaker: "B", eng: "That is true. By the way, do you drink <i class='grammar-target'>coffee</i>?", jpn: "その通りですね。ところで、コーヒーは飲みますか？" },
-            { speaker: "A", eng: "Yes, I drink it every morning. <i class='grammar-target'>Water</i> and <i class='grammar-target'>coffee</i> are my favorite drinks.", jpn: "はい、毎朝飲みます。水とコーヒーが私の好きな飲み物です。" }
+      dialogue: [
+            { speaker: "A", eng: "Do you like <i class='grammar-target'>dogs</i>?</span>", jpn: "犬は好きですか？" },
+            { speaker: "B", eng: "Yes, I love <i class='grammar-target'>dogs</i>. Actually, <i class='grammar-target'>cats</i> are my favorite animals, though.", jpn: "はい、犬は大好きです。でも、実は猫が一番好きな動物なんです。" },
+            { speaker: "A", eng: "<span class='swappable'>Me too!</span> <i class='grammar-target'>Animals</i> are really good for stress</span>, aren't they?", jpn: "私もです！動物って本当にストレスにいいですよね？" },
+            { speaker: "B", eng: "Definitely. <span class='swappable'>Speaking of relaxing,</span> do you usually drink <i class='grammar-target'>coffee</i>?", jpn: "間違いなくそうですね。リラックスといえば、普段コーヒーは飲みますか？" },
+            { speaker: "A", eng: "Yes, I drink it every morning. <i class='grammar-target'>Water</i> and <i class='grammar-target'>coffee</i> are my favorite drinks.", jpn: "はい、毎朝飲みます。水とコーヒーが一番好きな飲み物です。" },
+            { speaker: "B", eng: "<span class='swappable'>Same here.</span> <i class='grammar-target'>Tea</i> is nice too, especially in the evening.", jpn: "私も同じです。お茶も美味しいですよね、特に夜なんかは。" },
+            { speaker: "A", eng: "For sure. How about <i class='grammar-target'>sweets</i>? Do you like <i class='grammar-target'>chocolate</i>?", jpn: "確かに。甘いものはどうですか？チョコレートは好きですか？" },
+            { speaker: "B", eng: "Oh, I love <i class='grammar-target'>chocolate</i>! <i class='grammar-target'>Desserts</i> make everything better.", jpn: "ああ、チョコレートは大好きです！デザートがあると何でも最高になりますよね。" }
         ],
         dialogueStructure: [
             "Ask about general preferences <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(一般的な好みについて尋ねる)</span>",
             "> Answer + State favorite category <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(答える ＋ 一番好きなカテゴリーを伝える)</span>",
-            "Agree + State general fact <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 一般的な事実を述べる)</span>",
-            "> Agree + Ask about a general habit <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 一般的な習慣について尋ねる)</span>",
-            "Answer + State favorites <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(答える ＋ お気に入りのものを伝える)</span>"
+            "Relate + State general fact <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(共感する ＋ 一般的な事実を述べる)</span>",
+            "> Agree + Change topic naturally to habits <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 習慣へ自然に話題を変える)</span>",
+            "Answer + State favorites <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(答える ＋ お気に入りのものを伝える)</span>",
+            "> Express similarity + Add another general opinion <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同じだと伝える ＋ 別の一般的な意見を添える)</span>",
+            "Agree + Ask about a new category <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 新しいカテゴリーについて尋ねる)</span>",
+            "> Answer enthusiastically + Wrap up with a general truth <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(元気に答える ＋ 一般論で会話を締めくくる)</span>"
         ],
         expressions: [
+        
             { 
-                category: "1. Asking about general preferences (一般的な好みを尋ねる)", 
+                category: "3. Agreeing & expressing similarity (同意する・同じだと伝える)", 
                 options: [
-                    { eng: "Do you like dogs?", jpn: "犬は好きですか？" }, 
-                    { eng: "Do you eat meat?", jpn: "肉は食べますか？" }, 
-                    { eng: "Do you drink coffee?", jpn: "コーヒーは飲みますか？" }
+                    { eng: "Me too!", jpn: "私もです！" }, 
+                    { eng: "Same here.", jpn: "私も同じです。" }, 
+                  { eng: "I couldn't agree more.", jpn: "まったくその通りです（大賛成です）。" },
                 ] 
             },
             { 
-                category: "2. Making general statements (一般的な事実を伝える)", 
+                category: "4. Changing the topic naturally (自然に話題を変える)", 
                 options: [
-                    { eng: "Animals are very important for people.", jpn: "動物は人々にとってとても重要です。" }, 
-                    { eng: "Cats are my favorite animals.", jpn: "猫が私の一番好きな動物です。" }, 
-                    { eng: "Water is good for you.", jpn: "水は体に良いです。" }
+                    { eng: "Speaking of relaxing, do you drink coffee?", jpn: "リラックスといえば、コーヒーは飲みますか？" }, 
+                    { eng: "How about sweets?", jpn: "甘いものはどうですか？" }, 
+                    { eng: "By the way, do you like music?", jpn: "ところで、音楽は好きですか？" }
                 ] 
             }
         ],
-        grammar: {
+grammar: {
             point: "No article for general things (Zero Article) - 一般的な事柄を表す無冠詞（ゼロ冠詞）",
-            explanation: "When we talk about things in general (all dogs, all water in the world), we do NOT use 'the', 'a', or 'an'. We just use the plural noun (dogs, cars) or the uncountable noun (water, money, time). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「犬が好きです」「水は大切です」のように、特定の1つではなく「世の中のすべてのそれ」という一般的な事柄やカテゴリーについて話すときは、『a/an』や『the』などの冠詞を一切つけない「ゼロ冠詞」のルールを使います。数えられる名詞の場合は必ず複数形にして「dogs」「cats」とし、数えられない名詞の場合はそのまま「water」「coffee」として使います。もしここで「I like the dogs」と言ってしまうと、「（目の前にいる特定の）その犬たちが好きです」という意味になってしまうので注意しましょう。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how there are no articles before the general nouns: 'I love <u>dogs</u>' (not <em>the</em> dogs) and '<u>Water</u> and <u>coffee</u> are my favorite' (not <em>the</em> water). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：一般的な名詞の前に冠詞がないことに注目してください：『I love <u>dogs</u>（<em>the</em> dogs ではない）』や『<u>Water</u> and <u>coffee</u> are my favorite（<em>the</em> water ではない）』。)</span>",
+            explanation: "When we talk about things or people in general (all dogs, all water, or all music in the world), we do <strong>NOT</strong> use 'the', 'a', or 'an'. This is called the <strong>Zero Article</strong>.<br>• <strong>Countable Nouns → Plural (No 'the'):</strong> Use the plural form (e.g., <em>dogs, cars, apples, people</em>). Never use singular without an article (e.g., 'I like dog' is incorrect).<br>• <strong>Uncountable Nouns → Singular (No 'the'):</strong> Use the base form (e.g., <em>water, coffee, music, time, happiness</em>).<br>• <strong>General vs. Specific ('the'):</strong> Adding 'the' changes the meaning from <em>all things in general</em> to <em>specific ones</em> both speakers know about (e.g., <em>'I love dogs'</em> = all dogs in general vs. <em>'I love the dogs'</em> = the specific dogs in the park/your house).<br>• <strong>Abstract Concepts & Meals:</strong> We also use no article for general ideas (<em>love, life, stress</em>) and daily meals (<em>breakfast, lunch, dinner</em>).<br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「犬が好きです」「水は大切です」のように、特定のどれかではなく「世の中のすべてのそれ（カテゴリー全体）」という一般的な事柄について話すときは、『a/an』や『the』などの冠詞を一切つけない<strong>「ゼロ冠詞（無冠詞）」</strong>のルールを使います。<br>・<strong>数えられる名詞（可算名詞）→ 必ず「複数形」＋無冠詞：</strong> 1種類全体を表すため、必ず複数形にします（例：<em>dogs, cars, apples, people</em>）。※「I like dog.」のように単数形で無冠詞にするのは文法的に誤りです。<br>・<strong>数えられない名詞（不可算名詞）→ そのまま「単数形」＋無冠詞：</strong> 液体や抽象的なものはそのままの形で使います（例：<em>water, coffee, music, time, happiness</em>）。<br>・<strong>「無冠詞（一般）」と「the（特定）」の決定的な違い：</strong> 『the』をつけると「お互いが分かっている特定のもの」に意味が変わります。（例：<em>I love dogs.</em> ＝ 犬という動物全般が好き ／ <em>I love the dogs.</em> ＝ 公園にいるあの犬たち／あなたが飼っているその犬たちが好き）<br>・<strong>抽象的な概念や食事も無冠詞：</strong> <em>love（愛）, life（人生）, stress（ストレス）</em>などの目に見えない概念や、<em>breakfast（朝食）, lunch（昼食）, dinner（夕食）</em>などの日常の食事も、一般的な話をする時は冠詞をつけません。）</span>",
+            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how there are no articles before the general nouns: 'I love <u>dogs</u>' (all dogs, not <em>the</em> dogs), '<u>Animals</u> are really good for <u>stress</u>' (animals and stress in general), and '<u>Water</u> and <u>coffee</u> are my favorite drinks' (not <em>the</em> water). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：一般的な名詞の前に冠詞がないことに注目してください：『I love <u>dogs</u>（犬全般。<em>the</em> dogs ではない）』『<u>Animals</u> are really good for <u>stress</u>（動物全般とストレス全般）』『<u>Water</u> and <u>coffee</u> are my favorite drinks（水とコーヒー全般。<em>the</em> water ではない）』。)</span>",
             examples: [
-                { eng: "People need sleep.", jpn: "人は睡眠を必要とします。" },
+                { eng: "People need sleep.", jpn: "人（人間全般）は睡眠を必要とします。" },
                 { eng: "Cars are expensive.", jpn: "車（という乗り物全般）は高いです。" },
-                { eng: "I listen to music every day.", jpn: "私は毎日音楽（全般）を聴きます。" }
+                { eng: "I listen to music every day.", jpn: "私は毎日音楽（全般）を聴きます。" },
+                { eng: "Apples are good for your health.", jpn: "リンゴ（という果物全般）は健康に良いです。" },
+                { eng: "Time is more important than money.", jpn: "時間はお金よりも大切です。（抽象的な概念全般）" },
+                { eng: "Do you usually eat breakfast?", jpn: "普段、朝食は食べますか？（一般的な食事）" },
+                { eng: "Compare: I like coffee. (General) vs. I like the coffee here. (Specific)", jpn: "比較：私はコーヒー（全般）が好きです。 vs. 私はここの（特定の）コーヒーが好きです。" }
+            
             ]
         },
         grammarPracticeExample: { 
