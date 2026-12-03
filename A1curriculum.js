@@ -1945,13 +1945,13 @@ const a1Curriculum = [
             }
         }
     },
-    {
+   {
         id: 16,
         title: "Lesson 16: How to talk about your goals",
-        goal: "Express future desires, dreams, and life goals using 'want to' and 'would like to'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(『want to』や『would like to』を使って、将来の願望、夢、人生の目標を表現する。)</span>",
+        goal: "Express future desires, dreams, and life goals using 'want' and 'want to'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(『want』や『want to』を使って、将来の願望、夢、人生の目標を表現する。)</span>",
         vocab: [
-            { eng: "Want to", jpn: "〜したい（一般的な願望）", exEng: "I want to sleep.", exJpn: "私は眠りたいです。" },
-            { eng: "Would like to", jpn: "〜したいのですが（丁寧な願望）", exEng: "I would like to go.", exJpn: "私は行きたいです。" },
+            { eng: "Want", jpn: "〜が欲しい（物・事への願望）", exEng: "I want a new job.", exJpn: "私は新しい仕事が欲しいです。" },
+            { eng: "Want to", jpn: "〜したい（行動への願望）", exEng: "I want to sleep.", exJpn: "私は眠りたいです。" },
             { eng: "Goal", jpn: "目標", exEng: "What is your goal?", exJpn: "あなたの目標は何ですか？" },
             { eng: "Dream", jpn: "夢", exEng: "It is my dream.", exJpn: "それは私の夢です。" },
             { eng: "Future", jpn: "未来 / 将来", exEng: "In the future.", exJpn: "将来に。" },
@@ -1960,53 +1960,54 @@ const a1Curriculum = [
             { eng: "Abroad", jpn: "海外で / 海外へ", exEng: "I want to live abroad.", exJpn: "私は海外に住みたいです。" },
             { eng: "Learn", jpn: "学ぶ", exEng: "I want to learn English.", exJpn: "私は英語を学びたいです。" },
             { eng: "Speak", jpn: "話す", exEng: "I want to speak fluently.", exJpn: "私は流暢に話したいです。" },
-            { eng: "Job", jpn: "仕事", exEng: "I want a new job.", exJpn: "私は新しい仕事が欲しいです。" },
-            { eng: "Work", jpn: "働く", exEng: "I would like to work here.", exJpn: "私はここで働きたいです。" },
+            { eng: "Job", jpn: "仕事", exEng: "I want a good job.", exJpn: "私は良い仕事が欲しいです。" },
+            { eng: "Work", jpn: "働く", exEng: "I want to work here.", exJpn: "私はここで働きたいです。" },
             { eng: "Become", jpn: "〜になる", exEng: "I want to become a doctor.", exJpn: "私は医者になりたいです。" },
             { eng: "Travel", jpn: "旅行する", exEng: "I want to travel the world.", exJpn: "私は世界を旅行したいです。" }
         ],
         dialogue: [
-            { speaker: "A", eng: "<span class='swappable'>What do you <i class='grammar-target'>want to</i> do next year?</span>", jpn: "来年は何をしたいですか？" },
-            { speaker: "B", eng: "<span class='swappable'>I <i class='grammar-target'>want to</i> study abroad.</span>", jpn: "私は留学（海外で勉強）したいです。" },
-            { speaker: "A", eng: "Wow! <span class='swappable'>Where <i class='grammar-target'>would you like to</i> go?</span>", jpn: "わあ！どこに行きたいですか？" },
-            { speaker: "B", eng: "I <i class='grammar-target'>would like to</i> go to Canada. I <i class='grammar-target'>want to</i> learn English and see the beautiful nature.", jpn: "カナダに行きたいです。英語を学んで、美しい自然を見たいんです。" },
-            { speaker: "A", eng: "That is a great goal. I <i class='grammar-target'>want to</i> visit Canada someday, too.", jpn: "それは素晴らしい目標ですね。私もいつかカナダを訪れたいです。" },
+            { speaker: "A", eng: "What do you <i class='grammar-target'>want to</i> do next year?</span>", jpn: "来年は何をしたいですか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>want to</i> study abroad.</span>", jpn: "私は留学（海外で勉強）したいです。" },
+            { speaker: "A", eng: "<span class='swappable'>Wow! </span>Where do you <i class='grammar-target'>want to</i> go?</span>", jpn: "わあ！どこに行きたいですか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>want to</i> go to Canada. I <i class='grammar-target'>want to</i> learn English and see the beautiful nature.", jpn: "カナダに行きたいです。英語を学んで、美しい自然を見たいんです。" },
+            { speaker: "A", eng: "<span class='swappable'>That is a great goal. </span>I <i class='grammar-target'>want to</i> visit Canada someday, too.", jpn: "それは素晴らしい目標ですね。私もいつかカナダを訪れたいです。" },
             { speaker: "B", eng: "We should go together in the future!", jpn: "将来、一緒に行くべきですね！" }
         ],
         dialogueStructure: [
             "Ask about a future goal/desire <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(将来の目標や願望を尋ねる)</span>",
             "> State future desire <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(将来の願望を伝える)</span>",
-            "React + Ask for specific details (polite) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 丁寧な表現で詳細を尋ねる)</span>",
-            "> Answer politely + Give reasons <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(丁寧に答える ＋ 理由を伝える)</span>",
+            "React + Ask for specific details <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 詳細を尋ねる)</span>",
+            "> Answer + Give reasons <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(答える ＋ 理由を伝える)</span>",
             "Compliment + Share your own similar goal <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(褒める ＋ 自分の似たような目標を共有する)</span>",
             "> Make an enthusiastic suggestion <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(熱意のある提案をする)</span>"
         ],
-        expressions: [
+      expressions: [
             { 
-                category: "1. Asking about goals/desires (目標や願望を尋ねる)", 
+                category: "1. Responding to someone's plans (相手の予定に反応する)", 
                 options: [
-                    { eng: "What do you want to do next year?", jpn: "来年は何をしたいですか？" }, 
-                    { eng: "What do you want to be in the future?", jpn: "将来何になりたいですか？" }, 
-                    { eng: "Where would you like to go?", jpn: "どこに行きたいですか？" }
+                    { eng: "Wow!", jpn: "わあ！（すごい！）" }, 
+                    { eng: "Really? That sounds exciting!", jpn: "本当ですか？ワクワクしますね！" }, 
+                    { eng: "Oh, nice! Good for you!", jpn: "おお、いいですね！素晴らしい！" }
                 ] 
             },
             { 
-                category: "2. Stating goals/desires (目標や願望を伝える)", 
+                category: "2. Commenting on someone's goal (相手の目標にコメントする)", 
                 options: [
-                    { eng: "I want to study abroad.", jpn: "私は留学したいです。" }, 
-                    { eng: "I would like to go to Canada.", jpn: "私はカナダに行きたいです。" }, 
-                    { eng: "I want to become a doctor.", jpn: "私は医者になりたいです。" }
+                    { eng: "That is a great goal.", jpn: "それは素晴らしい目標ですね。" }, 
+                    { eng: "That's a wonderful dream!", jpn: "それは素敵な夢ですね！" }, 
+                    { eng: "I think you can do it!", jpn: "あなたならできると思います！" }
                 ] 
             }
         ],
         grammar: {
-            point: "Expressing desires (want to / would like to) - 願望の表現",
-            explanation: "We use 'want to' + base verb to talk about our desires, goals, and dreams. 'Would like to' + base verb means exactly the same thing, but it is more polite and formal. It is often used to show a thoughtful or serious dream. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「〜したい」という自分の願望や将来の目標、夢を語る時には、『want to + 動詞の原形』を使います。「want」だけだと「〜が欲しい」という物への欲求になりますが、「to + 動詞」を付けることで「〜する行動がしたい」という意味になります。<br>これと全く同じ意味で、より丁寧で少し大人びた表現が『would like to + 動詞の原形』です。レストランでの注文だけでなく、自分の真剣な夢や将来の計画を誰かに話す時にもよく使われます（「できれば〜したいです」というニュアンス）。I'd like to と短縮できます。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how A asks casually: 'What do you <u>want to</u> do', but asks about the specific dream more politely: 'Where <u>would you like to</u> go?' <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：Aが『What do you <u>want to</u> do』とカジュアルに尋ねた後、具体的な夢について『Where <u>would you like to</u> go?』とより丁寧に尋ねていることに注目してください。)</span>",
+            point: "Expressing desires ('want' vs. 'want to') - 願望の表現",
+            explanation: "We use <strong>'want' + noun</strong> when we desire a thing (e.g., <em>I want a new job</em>). When we want to do an action—like a goal or dream—we use <strong>'want to' + base verb</strong> (e.g., <em>I want to study abroad</em>). Remember to use <strong>'wants'</strong> for he, she, or it! <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「〜が欲しい」という物や事への欲求を表す時は『want + 名詞』を使います（例：I want a new job）。一方、「〜したい」という行動や将来の目標・夢を語る時には、『want to + 動詞の原形』を使います（例：I want to study abroad）。主語が he / she / it の時は『wants / wants to』になる点に注意しましょう。）</span>",
+            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how both speakers use 'want to' + base verb to ask and answer about goals: 'What do you <u>want to</u> do...?', 'I <u>want to</u> study abroad', and 'Where do you <u>want to</u> go?' <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：目標について尋ねたり答えたりする時に、『want to + 動詞の原形』が使われていることに注目してください。)</span>",
             examples: [
-                { eng: "I want to speak English fluently.", jpn: "私は英語を流暢に話したいです。" },
-                { eng: "I would like to become a teacher.", jpn: "私は教師になりたいです。" },
-                { eng: "Do you want to travel the world?", jpn: "世界を旅行したいですか？" }
+                { eng: "I want a new car.", jpn: "私は新しい車が欲しいです。（want + 名詞）" },
+                { eng: "I want to speak English fluently.", jpn: "私は英語を流暢に話したいです。（want to + 動詞の原形）" },
+                { eng: "She wants to become a teacher.", jpn: "彼女は教師になりたいです。（主語がSheなので wants to）" },
+                { eng: "Do you want to travel the world?", jpn: "世界を旅行したいですか？（疑問文）" }
             ]
         },
         grammarPracticeExample: { 
@@ -2014,29 +2015,29 @@ const a1Curriculum = [
             target: "I want to learn Spanish." 
         },
         grammarPractice: [
-            { prompt: "I / would like to / visit Europe" },
+            { prompt: "I / want to / visit Europe" },
             { prompt: "She / wants to / find a new job" },
             { prompt: "What / do you / want to / do ?" },
-            { prompt: "They / would like to / live abroad" },
-            { prompt: "I / want to / become a doctor" }
+            { prompt: "They / want to / live abroad" },
+            { prompt: "He / wants / a new car" }
         ],
         clickingGames: [
             { prompt: "来年は何をしたいですか？", target: "What do you want to do next year?", words: ["What", "do", "you", "want", "to", "do", "next", "year?"] },
             { prompt: "私は留学（海外で勉強）したいです。", target: "I want to study abroad.", words: ["I", "want", "to", "study", "abroad."] },
-            { prompt: "どこに行きたいですか？", target: "Where would you like to go?", words: ["Where", "would", "you", "like", "to", "go?"] },
-            { prompt: "カナダに行きたいです。", target: "I would like to go to Canada.", words: ["I", "would", "like", "to", "go", "to", "Canada."] },
+            { prompt: "どこに行きたいですか？", target: "Where do you want to go?", words: ["Where", "do", "you", "want", "to", "go?"] },
+            { prompt: "私は新しい仕事が欲しいです。", target: "I want a new job.", words: ["I", "want", "a", "new", "job."] },
             { prompt: "私は医者になりたいです。", target: "I want to become a doctor.", words: ["I", "want", "to", "become", "a", "doctor."] }
         ],
         dropdownGames: [
             { before: "I", options: ["want to", "want", "wants to"], answer: "want to", after: " learn how to play the guitar." },
             { before: "Where", options: ["do you want", "want you", "you want"], answer: "do you want", after: " to travel next?" },
-            { before: "I", options: ["would like to", "would like", "like to"], answer: "would like to", after: " become a manager in my company." },
+            { before: "I", options: ["want", "want to", "wants"], answer: "want", after: " a better job in the future." },
             { before: "My sister", options: ["wants to", "want to", "wants"], answer: "wants to", after: " study art in Paris." },
-            { before: "What", options: ["would you like", "do you like", "are you like"], answer: "would you like", after: " to do in the future?" }
+            { before: "What", options: ["do you want", "are you want", "you want"], answer: "do you want", after: " to do in the future?" }
         ],
         roleplay: {
             a: "Ask your partner what they want to do next year. Ask them what their big dream for the future is. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに来年何をしたいか尋ねてください。将来の大きな夢は何か尋ねてください。)</span>",
-            b: "Answer using 'I want to...' for next year, and 'I would like to...' for your big dream. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(来年については『I want to...』を使い、大きな夢については『I would like to...』を使って答えてください。)</span>"
+            b: "Answer using 'I want to...' for your plans next year, and 'I want...' or 'I want to...' for your big future dream. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(来年の予定については『I want to...』を使い、将来の大きな夢については『I want...』や『I want to...』を使って答えてください。)</span>"
         },
         homework: {
             vocab: [
@@ -2058,19 +2059,19 @@ const a1Curriculum = [
             reading1: {
                 title: "Task 2: Reading (New Year's Resolutions)",
                 instruction: "Read the blog post about a person's goals for the new year.",
-                eng: "<strong>My Goals for the Future</strong><br><br>This year, I have many big goals. First, I want to learn English. I study every day because I would like to live abroad in the future. Next year, I want to travel to Australia. It is my dream. To do this, I must save money. I want to save $5,000. Also, I would like to start a new job. I want to become a computer programmer. I know it is difficult, but I will work hard. What are your goals for the future?",
-                jpn: "<strong>私の将来の目標</strong><br><br>今年は、私にはたくさんの大きな目標があります。まず、英語を学びたいです。将来海外に住みたいと思っているので、毎日勉強しています。来年はオーストラリアに旅行したいです。それが私の夢です。これをするためには、お金を貯めなければなりません。5000ドル貯めたいです。また、新しい仕事を始めたいです。コンピュータープログラマーになりたいのです。難しいこととはわかっていますが、一生懸命頑張るつもりです。あなたの将来の目標は何ですか？"
+                eng: "<strong>My Goals for the Future</strong><br><br>This year, I have many big goals. First, I want to learn English. I study every day because I want to live abroad in the future. Next year, I want to travel to Australia. It is my dream. To do this, I must save money. I want to save $5,000. Also, I want a new job. I want to become a computer programmer. I know it is difficult, but I will work hard. What are your goals for the future?",
+                jpn: "<strong>私の将来の目標</strong><br><br>今年は、私にはたくさんの大きな目標があります。まず、英語を学びたいです。将来海外に住みたいと思っているので、毎日勉強しています。来年はオーストラリアに旅行したいです。それが私の夢です。これをするためには、お金を貯めなければなりません。5000ドル貯めたいです。また、新しい仕事が欲しいです。コンピュータープログラマーになりたいのです。難しいこととはわかっていますが、一生懸命頑張るつもりです。あなたの将来の目標は何ですか？"
             },
             expandedDialogue: [
                 { speaker: "A", eng: "You study Japanese every day. Why do you study so hard?", jpn: "あなたは毎日日本語を勉強していますね。なぜそんなに一生懸命勉強するのですか？" },
                 { speaker: "B", eng: "Because I want to work in Tokyo.", jpn: "東京で働きたいからです。" },
-                { speaker: "A", eng: "That is a great goal. What kind of job do you want to do?", jpn: "それは素晴らしい目標ですね。どんな仕事をしたいのですか？" },
-                { speaker: "B", eng: "I would like to become an English teacher in Japan. I love teaching.", jpn: "日本で英語の先生になりたいです。教えることが大好きなんです。" },
+                { speaker: "A", eng: "That is a great goal. What kind of job do you want?", jpn: "それは素晴らしい目標ですね。どんな仕事が欲しいですか（したいですか）？" },
+                { speaker: "B", eng: "I want to become an English teacher in Japan. I love teaching.", jpn: "日本で英語の先生になりたいです。教えることが大好きなんです。" },
                 { speaker: "A", eng: "I think you will be a great teacher. Good luck!", jpn: "あなたは素晴らしい先生になると思いますよ。頑張って！" }
             ],
             writingTask: {
-                promptEng: "Write three sentences about your goals or dreams. Use 'I want to...' for a short-term goal, and 'I would like to...' for a big life dream.",
-                promptJpn: "あなたの目標や夢について3つの文を書いてください。短期的な目標には『I want to...』を、人生の大きな夢には『I would like to...』を使用してください。"
+                promptEng: "Write three sentences about your goals or dreams. Use 'I want...' for something you want to have, and 'I want to...' for things you want to do.",
+                promptJpn: "あなたの目標や夢について3つの文を書いてください。欲しいものには『I want...』を、したい行動には『I want to...』を使用してください。"
             }
         }
     },{
@@ -3330,92 +3331,113 @@ grammar: {
             }
         }
     },
-    {
+   {
         id: 26,
         title: "Lesson 26: How to talk about your abilities",
-        goal: "Ask and answer questions about the skills and abilities you have. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(自分ができるスキルや能力について質問し、答える。)</span>",
+        goal: "Ask and answer questions about skills and abilities using 'can + adverb' and 'be good at + -ing'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(『can + 副詞』や『be good at + 動詞のing形』を使って、スキルや得意なことについて質問し、答える。)</span>",
         vocab: [
-            { eng: "Swim", jpn: "泳ぐ", exEng: "I can swim.", exJpn: "私は泳げます。" },
+            { eng: "Swim", jpn: "泳ぐ", exEng: "I can swim fast.", exJpn: "私は速く泳げます。" },
             { eng: "Drive", jpn: "運転する", exEng: "He can drive a car.", exJpn: "彼は車を運転できます。" },
-            { eng: "Speak", jpn: "話す", exEng: "She speaks English.", exJpn: "彼女は英語を話します。" },
+            { eng: "Speak", jpn: "話す", exEng: "She speaks English well.", exJpn: "彼女は英語を上手に話します。" },
             { eng: "Ride", jpn: "乗る", exEng: "Ride a bicycle.", exJpn: "自転車に乗る。" },
-            { eng: "Use", jpn: "使う", exEng: "I use a computer.", exJpn: "私はコンピューターを使います。" },
+            { eng: "Use", jpn: "使う", exEng: "I am good at using computers.", exJpn: "私はコンピューターを使うのが得意です。" },
             { eng: "Play", jpn: "演奏する / スポーツをする", exEng: "Play the piano.", exJpn: "ピアノを弾く。" },
-            { eng: "Cook", jpn: "料理する", exEng: "He cooks well.", exJpn: "彼は料理が上手です。" },
-            { eng: "Ski", jpn: "スキーをする", exEng: "We ski in winter.", exJpn: "私たちは冬にスキーをします。" },
+            { eng: "Cook", jpn: "料理する", exEng: "He is good at cooking.", exJpn: "彼は料理が得意です。" },
+            { eng: "Ski", jpn: "スキーをする", exEng: "We can ski well.", exJpn: "私たちは上手にスキーができます。" },
             { eng: "Sing", jpn: "歌う", exEng: "She sings nicely.", exJpn: "彼女は上手に歌います。" },
-            { eng: "Dance", jpn: "踊る", exEng: "They dance together.", exJpn: "彼らは一緒に踊ります。" },
-            { eng: "Fast", jpn: "速く", exEng: "He runs fast.", exJpn: "彼は速く走ります。" },
-            { eng: "Well", jpn: "上手に", exEng: "You speak well.", exJpn: "あなたは上手に話します。" },
-            { eng: "A little", jpn: "少し", exEng: "I speak a little French.", exJpn: "私はフランス語を少し話します。" },
-            { eng: "Language", jpn: "言語", exEng: "Learn a new language.", exJpn: "新しい言語を学ぶ。" }
+            { eng: "Dance", jpn: "踊る", exEng: "I am good at dancing.", exJpn: "私は踊ることが得意です。" },
+            { eng: "Fast", jpn: "速く", exEng: "He can run fast.", exJpn: "彼は速く走れます。" },
+            { eng: "Well", jpn: "上手に", exEng: "You can speak English well.", exJpn: "あなたは英語を上手に話せます。" },
+            { eng: "A little", jpn: "少し", exEng: "I can speak a little French.", exJpn: "私はフランス語を少し話せます。" },
+            { eng: "Good at", jpn: "〜が得意だ", exEng: "She is good at drawing.", exJpn: "彼女は絵を描くのが得意です。" }
         ],
-        dialogue: [
-            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>Can you drive</i> a car?</span>", jpn: "車を運転できますか？" },
-            { speaker: "B", eng: "<i class='grammar-target'>Yes, I can</i>. I drive every day. <span class='swappable'><i class='grammar-target'>Can you speak</i> Spanish?</span>", jpn: "はい、できます。毎日運転します。あなたはスペイン語を話せますか？" },
-            { speaker: "A", eng: "<i class='grammar-target'>No, I can't</i>. But <i class='grammar-target'>I can speak</i> a little French.", jpn: "いいえ、話せません。でも、フランス語が少し話せます。" },
-            { speaker: "B", eng: "That is cool. Can you play the piano?", jpn: "それはかっこいいですね。ピアノは弾けますか？" },
-            { speaker: "A", eng: "Yes, <i class='grammar-target'>I can play</i> it very well.", jpn: "はい、とても上手に弾けます。" }
+ dialogue: [
+            { speaker: "A", eng: "<i class='grammar-target'>Can you speak</i> English?</span>", jpn: "英語を話せますか？" },
+            { speaker: "B", eng: "<i class='grammar-target'>Yes, I can</i>. I <i class='grammar-target'>can speak</i> English <i class='grammar-target'>well</i>. What are you <i class='grammar-target'>good at</i>?</span>", jpn: "はい、話せます。英語を上手に話せますよ。あなたは何が得意ですか？" },
+            { speaker: "A", eng: "I <i class='grammar-target'>am good at dancing</i></span>, and I <i class='grammar-target'>can swim fast</i>.", jpn: "私は踊ることが得意で、速く泳ぐこともできます。" },
+            { speaker: "B", eng: "<span class='swappable'>That is cool!</span> <i class='grammar-target'>Can you cook</i>?</span>", jpn: "すごいですね！料理はできますか？" },
+            { speaker: "A", eng: "<i class='grammar-target'>No, I can't</i>. I am <i class='grammar-target'>not good at cooking</i> at all! <span class='swappable'>How about you?</span>", jpn: "いいえ、できません。料理はまったく得意ではないんです！あなたはどうですか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>can cook a little</i>, and I <i class='grammar-target'>am good at making</i> pasta.", jpn: "少し料理ができますよ。それにパスタを作るのが得意です。" },
+            { speaker: "A", eng: "That sounds great!</span> Please teach me sometime!", jpn: "それはいいですね！今度私にも教えてください！" }
         ],
         dialogueStructure: [
-            "Ask about an ability <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(能力について尋ねる)</span>",
-            "> Answer affirmatively + Ask about a language <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(肯定で答える ＋ 言語について尋ねる)</span>",
-            "Answer negatively + State a limited ability <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(否定で答える ＋ 限られた能力を伝える)</span>",
-            "> React + Ask about a skill <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ スキルについて尋ねる)</span>",
-            "Answer affirmatively with detail <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(詳細を加えて肯定で答える)</span>"
+            "Ask about an ability (Can you...) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(能力について尋ねる)</span>",
+            "> Answer with adverb + Ask what they are good at <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(副詞を加えて答える ＋ 得意なことを尋ねる)</span>",
+            "State what you are good at (-ing) + Another ability <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(得意なこと(-ing) ＋ 他の能力を伝える)</span>",
+            "> Comment on ability + Ask about another skill <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(能力にコメントする ＋ 別のスキルについて尋ねる)</span>",
+            "Answer negatively + Say what you are not good at + Ask back <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(否定で答える ＋ 苦手なことを伝える ＋ 聞き返す)</span>",
+            "> State ability with adverb + State what you are good at <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(副詞を使って能力を伝える ＋ 得意なことを伝える)</span>",
+            "Comment on ability + Make a friendly request <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(能力にコメントする ＋ お願いをする)</span>"
         ],
         expressions: [
             { 
-                category: "1. Asking about abilities (能力を尋ねる)", 
+                category: "1. Commenting on abilities (能力についてコメントする)", 
                 options: [
-                    { eng: "Can you drive a car?", jpn: "車を運転できますか？" }, 
-                    { eng: "Can you swim?", jpn: "泳げますか？" }, 
-                    { eng: "Can you speak Spanish?", jpn: "スペイン語を話せますか？" }
+                    { eng: "That is cool!", jpn: "すごいですね！／かっこいいですね！" }, 
+                    { eng: "That sounds great!", jpn: "それはいいですね！" }, 
+                    { eng: "You are amazing!", jpn: "あなたはすごいですね！" }
                 ] 
             },
             { 
-                category: "2. Answering about abilities (能力について答える)", 
+                category: "2. Reversing a question (質問を逆にする)", 
                 options: [
-                    { eng: "Yes, I can.", jpn: "はい、できます。" }, 
-                    { eng: "No, I can't.", jpn: "いいえ、できません。" }, 
-                    { eng: "I can speak a little French.", jpn: "フランス語が少し話せます。" }
+                    { eng: "What about you?", jpn: "あなたはどうですか？" }, 
+                    { eng: "And you?", jpn: "あなたは？" }, 
+                    { eng: "How about yourself?.", jpn: "ご自身はどうですか？" }
                 ] 
-            }
+            },
+           
         ],
         grammar: {
-            point: "Modal Verb 'Can' for Ability - 助動詞 'Can'（能力）",
-            explanation: "We use 'can' followed by a base verb to talk about skills and abilities. The negative form is 'cannot' or 'can't'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「〜ができる」という能力やスキルを表す時には、助動詞の『can』を使います。使い方のルールはとても簡単で、主語（I, you, he, she など）に関係なく常に形が変わりません。また、『can』の後ろに来る動詞は、必ず「原形（元の形）」になります（例：He can <strong>swim</strong>）。否定形は『cannot』または省略形の『can't』を使います。質問を作る時は『Can you...?』と Can を文の先頭に持ってくるだけで完成します。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the structure: '<u>Can you drive</u> a car?' and '<u>I can speak</u> a little French.' <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『<u>Can you drive</u>...』や『<u>I can speak</u>...』の構造に注目してください。)</span>",
+            point: "'Can + Adverb' & 'Be good at + -ing' - 能力と得意なことの表現",
+            explanation: `
+                We have two common ways to talk about skills and abilities:<br><br>
+                <strong>1. 'Can' + Base Verb (+ Adverb)</strong><br>
+                Use <strong>'can' + base verb</strong> to say you are able to do something. Add simple adverbs like <strong>well</strong> (上手に), <strong>fast</strong> (速く), or <strong>a little</strong> (少し) at the end of the sentence to show <em>how</em> well you can do it. (Note: Use <em>well</em>, not <em>good</em>!)<br><br>
+                <strong>2. 'Be good at' + Verb-ing</strong><br>
+                Use <strong>am / is / are + good at + verb-ing</strong> to talk about things you have a natural talent or skill for (e.g., <em>I am good at danc<strong>ing</strong></em>). Remember to change the verb to the <strong>-ing</strong> form!<br>
+                <span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>
+                （スキルや能力を表す表現には、大きく分けて2つのパターンがあります。<br>
+                <strong>1. 『can + 動詞の原形 (+ 副詞)』</strong><br>
+                「〜ができる」を表す時は『can + 動詞の原形』を使います。文の最後に <strong>well</strong>（上手に）、<strong>fast</strong>（速く）、<strong>a little</strong>（少し）などの副詞を置くと、「どのくらいできるか」を詳しく伝えられます。（※形容詞の good ではなく、副詞の <strong>well</strong> を使うのがポイントです！）<br>
+                <strong>2. 『be動詞 + good at + 動詞のing形』</strong><br>
+                「〜することが得意だ」と言いたい時は『am / is / are + good at + 動詞のing形』を使います。前置詞 at の後ろなので、動詞は必ず <strong>-ing形</strong> に変えます（例：dance → danc<strong>ing</strong> / swim → swimm<strong>ing</strong>）。）
+                </span>
+            `,
+            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the adverb 'well' at the end of 'I <u>can speak</u> English <u>well</u>', and the '-ing' verb after 'good at' in 'I <u>am good at dancing</u>' and '<u>not good at cooking</u>'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『I <u>can speak</u> English <u>well</u>』の文末の副詞 well と、『good at』の後ろに動詞のing形（dancing / cooking）が来ている点に注目してください。)</span>",
             examples: [
-                { eng: "I can swim very fast.", jpn: "私はとても速く泳ぐことができます。" },
-                { eng: "She can't speak English.", jpn: "彼女は英語を話せません。" },
-                { eng: "Can he play the guitar?", jpn: "彼はギターを弾けますか？" }
+                { eng: "I can speak English well.", jpn: "私は英語を上手に話せます。（can + 動詞の原形 + 副詞 well）" },
+                { eng: "He can run very fast.", jpn: "彼はとても速く走ることができます。（can + 動詞の原形 + 副詞 fast）" },
+                { eng: "I am good at dancing.", jpn: "私は踊ることが得意です。（be good at + 動詞のing形）" },
+                { eng: "She is good at playing the piano.", jpn: "彼女はピアノを弾くのが得意です。（be good at + 動詞のing形）" },
+                { eng: "They aren't good at swimming.", jpn: "彼らは泳ぐのが得意ではありません。（否定文）" }
             ]
         },
         grammarPracticeExample: { 
-            prompt: "He / drive a car (+)", 
-            target: "He can drive a car." 
+            prompt: "I / good at / dance", 
+            target: "I am good at dancing." 
         },
         grammarPractice: [
-            { prompt: "I / speak Spanish (-)" },
-            { prompt: "They / play tennis (+)" },
-            { prompt: "She / swim fast (?)" },
-            { prompt: "We / cook Italian food (+)" },
-            { prompt: "You / play the piano (-)" }
+            { prompt: "I / can / speak English / well" },
+            { prompt: "She / good at / cook" },
+            { prompt: "He / can / swim / fast" },
+            { prompt: "They / good at / play tennis" },
+            { prompt: "I / not good at / sing" }
         ],
         clickingGames: [
-            { prompt: "車を運転できますか？", target: "Can you drive a car?", words: ["Can", "you", "drive", "a", "car?"] },
-            { prompt: "はい、とても上手に泳げます。", target: "Yes, I can swim very well.", words: ["Yes,", "I", "can", "swim", "very", "well."] },
-            { prompt: "彼女はスペイン語を話せません。", target: "She can't speak Spanish.", words: ["She", "can't", "speak", "Spanish."] },
-            { prompt: "少しフランス語が話せます。", target: "I can speak a little French.", words: ["I", "can", "speak", "a", "little", "French."] },
-            { prompt: "彼らはピアノを弾けますか？", target: "Can they play the piano?", words: ["Can", "they", "play", "the", "piano?"] }
+            { prompt: "私は英語を上手に話せます。", target: "I can speak English well.", words: ["I", "can", "speak", "English", "well."] },
+            { prompt: "私は踊ることが得意です。", target: "I am good at dancing.", words: ["I", "am", "good", "at", "dancing."] },
+            { prompt: "はい、とても速く泳げます。", target: "Yes, I can swim very fast.", words: ["Yes,", "I", "can", "swim", "very", "fast."] },
+            { prompt: "彼女は料理が得意です。", target: "She is good at cooking.", words: ["She", "is", "good", "at", "cooking."] },
+            { prompt: "少しフランス語が話せます。", target: "I can speak a little French.", words: ["I", "can", "speak", "a", "little", "French."] }
         ],
         dropdownGames: [
+            { before: "I can speak English", options: ["well", "good", "nice"], answer: "well", after: "." },
+            { before: "I am good at", options: ["dancing", "dance", "dances"], answer: "dancing", after: "." },
             { before: "Can you", options: ["swim", "swims", "swimming"], answer: "swim", after: " fast?" },
-            { before: "No, I", options: ["can't", "don't", "am not"], answer: "can't", after: " speak Chinese." },
-            { before: "I", options: ["can", "am", "do"], answer: "can", after: " play the guitar." },
-            { before: "", options: ["Can", "Do", "Are"], answer: "Can", after: " she ride a bicycle?" },
-            { before: "He can cook very", options: ["well", "good", "nice"], answer: "well", after: "." }
+            { before: "She", options: ["is", "can", "does"], answer: "is", after: " good at playing the piano." },
+            { before: "He can run very", options: ["fast", "fastly", "good"], answer: "fast", after: "." }
+        
         ],
         roleplay: {
             a: "You are getting to know a new coworker. Ask them if they can drive, and ask what languages they can speak. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(新しい同僚のことを知ろうとしています。運転できるか尋ね、何語が話せるか聞いてください。)</span>",
@@ -3864,78 +3886,102 @@ grammar: {
             { eng: "Soup", jpn: "スープ", exEng: "The soup is very hot.", exJpn: "そのスープはとても熱いです。" },
             { eng: "Apple", jpn: "りんご", exEng: "I bought an apple.", exJpn: "私はリンゴを買いました。" }
         ],
-        dialogue: [
+      dialogue: [
             { speaker: "A", eng: "Hello, are you ready to order?", jpn: "こんにちは、ご注文はお決まりですか？" },
-            { speaker: "B", eng: "Yes, please. <span class='swappable'>I <i class='grammar-target'>would like</i> a sandwich.</span>", jpn: "はい、お願いします。サンドイッチをください。" },
-            { speaker: "A", eng: "Sure. Would you like a drink with that?", jpn: "かしこまりました。ご一緒に飲み物はいかがですか？" },
-            { speaker: "B", eng: "Yes. <i class='grammar-target'>Can I have</i> a cup of coffee?", jpn: "はい。コーヒーを一杯いただけますか？" },
-            { speaker: "A", eng: "Of course. <span class='swappable'>Is that for here or to go?</span>", jpn: "もちろんです。店内でお召し上がりですか、それともお持ち帰りですか？" },
+            { speaker: "B", eng: "Yes, please. <span class='swappable'>I want the pizza <i class='grammar-target'>and</i> the pasta.</span>", jpn: "はい、お願いします。ピザとパスタが欲しいです。" },
+            { speaker: "A", eng: "Sure. <span class='swappable'>Would you like soup <i class='grammar-target'>or</i> salad with that?</span>", jpn: "かしこまりました。ご一緒にスープとサラダ、どちらになさいますか？" },
+            { speaker: "B", eng: "Actually, <span class='swappable'>I <i class='grammar-target'>don't</i> want soup <i class='grammar-target'>or</i> salad.</span> Just water, please.", jpn: "実は、スープもサラダもいりません。お水だけお願いします。" },
+            { speaker: "A", eng: "Of course. <span class='swappable'>Is that for here <i class='grammar-target'>or</i> to go?</span>", jpn: "もちろんです。店内でお召し上がりですか、それともお持ち帰りですか？" },
             { speaker: "B", eng: "<span class='swappable'>For here, please.</span>", jpn: "店内でお願いします。" }
         ],
         dialogueStructure: [
             "Greet + Ask if ready to order <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(挨拶 ＋ 注文が決まったか尋ねる)</span>",
-            "> Agree + Order food <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 食べ物を注文する)</span>",
-            "Acknowledge + Ask about drinks <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 飲み物について尋ねる)</span>",
-            "> Agree + Order a drink <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 飲み物を注文する)</span>",
-            "Acknowledge + Ask for here or to go <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 店内か持ち帰りか尋ねる)</span>",
+            "> Agree + Order 2 of 2 things (and) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(同意する ＋ 2つとも注文する)</span>",
+            "Acknowledge + Offer a choice (or) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 選択肢を提示する)</span>",
+            "> Decline 2 of 2 things (not ... or) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(2つとも断る)</span>",
+            "Acknowledge + Ask for here or to go (or) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 店内か持ち帰りか尋ねる)</span>",
             "> Answer location <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(場所を答える)</span>"
         ],
         expressions: [
             { 
-                category: "1. Ordering food/drinks (食べ物や飲み物の注文)", 
+                category: "1. Asking about choices (選択肢を尋ねる - or)", 
                 options: [
-                    { eng: "I would like a sandwich.", jpn: "サンドイッチをください。" }, 
-                    { eng: "I would like a cup of coffee.", jpn: "コーヒーを一杯ください。" }, 
-                    { eng: "I'd like a salad.", jpn: "サラダをください。" }
+                    { eng: "Would you like the pizza or the pasta?", jpn: "ピザとパスタ、どちらがよろしいですか？" }, 
+                    { eng: "Would you like soup or salad?", jpn: "スープとサラダ、どちらになさいますか？" }, 
+                    { eng: "Is that for here or to go?", jpn: "店内でお召し上がりですか、それともお持ち帰りですか？" }
                 ] 
             },
             { 
-                category: "2. Dining preference (店内か持ち帰りか)", 
+                category: "2. Wanting both vs. neither (両方欲しい / 両方いらない)", 
                 options: [
-                    { eng: "Is that for here or to go?", jpn: "店内でお召し上がりですか、それともお持ち帰りですか？" }, 
-                    { eng: "For here, please.", jpn: "店内でお願いします。" }, 
-                    { eng: "To go, please.", jpn: "持ち帰りでお願いします。" }
+                    { eng: "I want the pizza and the pasta.", jpn: "ピザとパスタの両方が欲しいです。" }, 
+                    { eng: "I don't want the pizza or the pasta.", jpn: "ピザもパスタもいりません。" }, 
+                    { eng: "I don't want soup or salad.", jpn: "スープもサラダもいりません。" }
                 ] 
             }
         ],
-        grammar: {
-            point: "'Would like' for Requests - 丁寧な依頼表現 (Would like)",
-            explanation: "We use 'would like' to politely ask for something or state what we want. It is much more polite than saying 'I want'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（お店で注文をする時や、自分の希望を丁寧に伝える時には、『I want（〜が欲しい）』の代わりに『I would like...』を使います。これは「〜をいただきたいのですが」という非常に丁寧で一般的な表現です。I would like を短縮して『I'd like...』と言うこともよくあります。また、店員さんが「〜はいかがですか？」と勧める時にも『Would you like...?』が使われます。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the polite requests: 'I <u>would like</u> a sandwich' and '<u>Would</u> you <u>like</u> a drink with that?' <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『I <u>would like</u> a sandwich』などの丁寧な依頼に注目してください。)</span>",
+grammar: {
+            point: "'And' vs. 'Or' (Choices, Both, & Neither) - 選択・両方・否定の接続詞 (and / or)",
+            explanation: `
+                We use <strong>'and'</strong> and <strong>'or'</strong> differently depending on whether a sentence is a question, positive, or negative:<br><br>
+                <strong>1. Choices (Questions): Use 'or' (A or B)</strong><br>
+                When offering a choice between two options (you usually pick 1 of 2), use <strong>'or'</strong>.<br><br>
+                <strong>2. Positive Sentences (+): Use 'and' (2 of 2)</strong><br>
+                When you want <em>both</em> items (2 of 2 things), connect them with <strong>'and'</strong>.<br><br>
+                <strong>3. Negative Sentences (-): Use 'not ... or' (0 of 2)</strong><br>
+                When you do <em>not</em> want either item (0 of 2 things), use <strong>'or'</strong> after a negative verb (<em>don't, doesn't, can't, isn't</em>). Using 'and' here is a common mistake—'not + or' cancels out both items!<br>
+                <span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>
+                （英語では、疑問文（選択）・肯定文・否定文によって <strong>and</strong> と <strong>or</strong> を使い分けます。<br>
+                <strong>1. 選択肢を提示する時（疑問文）：or</strong><br>
+                「AとB、どちらにしますか？」と2つから1つを選んでもらう時は『or』を使います。<br>
+                <strong>2. 両方とも欲しい時（肯定文）：and</strong><br>
+                2つのうち「両方とも（2つとも）」欲しい・する時は『and』でつなぎます。<br>
+                <strong>3. 両方とも欲しくない時（否定文）：not ... or</strong><br>
+                「AもBも欲しくない（2つともいらない）」と否定文（don't / doesn't など）で言う時は、and ではなく必ず『or』を使います。日本語の「〜と〜はいらない」につられて and を使うと「（セットでは）いらない（＝片方ならいる）」という別の意味になってしまうため注意が必要です。）
+                </span>
+            `,
+            inDialogue: "<strong>Usage in Dialogue:</strong> Notice how 'and' connects two wanted items ('the pizza <u>and</u> the pasta'), while 'or' is used for choices ('soup <u>or</u> salad?') and negatives ('<u>don't</u> want soup <u>or</u> salad'). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：両方欲しい時は『and』、選択肢や否定文では『or』が使われている点に注目してください。)</span>",
             examples: [
-                { eng: "I would like a cup of tea, please.", jpn: "紅茶を一杯お願いします。" },
-                { eng: "She would like the chicken salad.", jpn: "彼女はチキンサラダをお願いしたいそうです。" },
-                { eng: "Would you like some water?", jpn: "お水はいかがですか？" }
+                { eng: "Would you like the pizza or the pasta?", jpn: "ピザとパスタ、どちらがよろしいですか？（選択：or）" },
+                { eng: "Do you want coffee or tea?", jpn: "コーヒーと紅茶、どちらがいいですか？（選択：or）" },
+                { eng: "Is that for here or to go?", jpn: "店内でお召し上がりですか、お持ち帰りですか？（選択：or）" },
+                { eng: "I want the pizza and the pasta.", jpn: "ピザとパスタの両方が欲しいです。（2つとも欲しい：and）" },
+                { eng: "She would like a burger and fries.", jpn: "彼女はハンバーガーとポテトの両方を注文したいです。（2つとも欲しい：and）" },
+                { eng: "I don't want the pizza or the pasta.", jpn: "ピザもパスタも欲しくありません。（0 of 2 / 両方いらない：not ... or）" },
+                { eng: "He doesn't drink coffee or tea.", jpn: "彼はコーヒーも紅茶も飲みません。（0 of 2 / 両方飲まない：not ... or）" },
+                { eng: "We don't need forks or spoons.", jpn: "フォークもスプーンも必要ありません。（0 of 2 / 両方いらない：not ... or）" }
+          
             ]
         },
         grammarPracticeExample: { 
-            prompt: "I / a sandwich", 
-            target: "I would like a sandwich." 
+            prompt: "Choice: pizza / pasta (Would you like...)", 
+            target: "Would you like the pizza or the pasta?" 
         },
         grammarPractice: [
-            { prompt: "We / some coffee" },
-            { prompt: "He / a salad" },
-            { prompt: "They / two tickets" },
-            { prompt: "She / a cup of tea" },
-            { prompt: "I / some water" }
+            { prompt: "2 of 2: I want / pizza / pasta" },
+            { prompt: "0 of 2: I don't want / pizza / pasta" },
+            { prompt: "Choice: Would you like / coffee / tea" },
+            { prompt: "0 of 2: She doesn't want / soup / salad" },
+            { prompt: "2 of 2: We want / burgers / fries" }
         ],
         clickingGames: [
-            { prompt: "コーヒーをお願いします。", target: "I would like a coffee.", words: ["I", "would", "like", "a", "coffee."] },
-            { prompt: "メニューをいただけますか？", target: "Can I have the menu?", words: ["Can", "I", "have", "the", "menu?"] },
-            { prompt: "彼らは水をいくらか欲しいです。", target: "They would like some water.", words: ["They", "would", "like", "some", "water."] },
-            { prompt: "デザートはいかがですか？", target: "Would you like a dessert?", words: ["Would", "you", "like", "a", "dessert?"] },
-            { prompt: "ここでお召し上がりですか、それともお持ち帰りですか？", target: "For here or to go?", words: ["For", "here", "or", "to", "go?"] }
+            { prompt: "ピザとパスタ、どちらがよろしいですか？", target: "Would you like the pizza or the pasta?", words: ["Would", "you", "like", "the", "pizza", "or", "the", "pasta?"] },
+            { prompt: "私はピザとパスタ（の両方）が欲しいです。", target: "I want the pizza and the pasta.", words: ["I", "want", "the", "pizza", "and", "the", "pasta."] },
+            { prompt: "私はピザもパスタも欲しくありません。", target: "I don't want the pizza or the pasta.", words: ["I", "don't", "want", "the", "pizza", "or", "the", "pasta."] },
+            { prompt: "コーヒーと紅茶、どちらになさいますか？", target: "Would you like coffee or tea?", words: ["Would", "you", "like", "coffee", "or", "tea?"] },
+            { prompt: "彼はスープもサラダも欲しくありません。", target: "He doesn't want soup or salad.", words: ["He", "doesn't", "want", "soup", "or", "salad."] }
         ],
         dropdownGames: [
-            { before: "I", options: ["would", "do", "am"], answer: "would", after: " like a sandwich." },
-            { before: "", options: ["Would", "Do", "Can"], answer: "Would", after: " you like some coffee?" },
-            { before: "Can I", options: ["have", "has", "having"], answer: "have", after: " a glass of water?" },
-            { before: "He would", options: ["like", "likes", "liking"], answer: "like", after: " a slice of cake." },
-            { before: "Is that for", options: ["here", "there", "house"], answer: "here", after: " or to go?" }
+            { before: "Would you like the pizza", options: ["or", "and", "but"], answer: "or", after: " the pasta?" },
+            { before: "I want the pizza", options: ["and", "or", "not"], answer: "and", after: " the pasta." },
+            { before: "I don't want the pizza", options: ["or", "and", "no"], answer: "or", after: " the pasta." },
+            { before: "She doesn't like coffee", options: ["or", "and", "with"], answer: "or", after: " tea." },
+            { before: "We want the soup", options: ["and", "or", "not"], answer: "and", after: " the salad." }
         ],
         roleplay: {
-            a: "You are a customer at a cafe. Order food, order a drink, and say you want to eat in the cafe. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはカフェの客です。食べ物と飲み物を注文し、店内で食べることを伝えてください。)</span>",
-            b: "You are a cafe clerk. Ask the customer what they want, ask if they want a drink, and ask if it is for here or to go. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(カフェの店員役です。注文を伺い、飲み物がいるか聞き、店内か持ち帰りかを確認してください。)</span>"
+            a: "You are a customer at an Italian restaurant. Order two things using 'and', say you don't want two side items using 'don't ... or', and answer if it is for here or to go. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはイタリアンレストランの客です。「and」を使って2品注文し、「don't ... or」を使ってサイドメニュー2品を断り、店内か持ち帰りかを答えてください。)</span>",
+            b: "You are a restaurant server. Ask the customer if they are ready, offer a choice between two side dishes using 'or', and ask if it is for here or to go. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(レストランの店員役です。注文を伺い、「or」を使って2つのサイドメニューから選択してもらい、店内か持ち帰りかを確認してください。)</span>"
+        
         },
         homework: {
             vocab: [
@@ -3993,79 +4039,81 @@ grammar: {
             { eng: "Seat", jpn: "座席", exEng: "This is my seat.", exJpn: "ここは私の席です。" }
         ],
         dialogue: [
-            { speaker: "A", eng: "Hello, <span class='swappable'>I <i class='grammar-target'>would like to buy</i> a ticket to London, please.</span>", jpn: "こんにちは、ロンドン行きの切符を買いたいのですが。" },
-            { speaker: "B", eng: "Sure. One-way or round-trip?", jpn: "かしこまりました。片道ですか、それとも往復ですか？" },
-            { speaker: "A", eng: "<span class='swappable'>One-way, please.</span> How much is it?", jpn: "片道でお願いします。いくらですか？" },
-            { speaker: "B", eng: "It is twenty pounds.", jpn: "20ポンドです。" },
-            { speaker: "A", eng: "Here you go. What time does the train leave?", jpn: "はい、どうぞ。電車は何時に出発しますか？" },
+            { speaker: "A", eng: "Hello, I <i class='grammar-target'>would like to buy</i> a ticket to London, please.</span>", jpn: "こんにちは、ロンドン行きの切符を買いたいのですが。" },
+            { speaker: "B", eng: "Sure. <i class='grammar-target'>Would you like</i> a one-way or round-trip ticket?</span>", jpn: "かしこまりました。片道切符と往復切符のどちらになさいますか？" },
+            { speaker: "A", eng: "I <i class='grammar-target'>would like</i> a one-way ticket, please.</span> How much is it?", jpn: "片道切符をお願いします。いくらですか？" },
+            { speaker: "B", eng: "<span class='swappable'>It is twenty pounds.</span> <i class='grammar-target'>Would you like to pay</i> by cash or card?</span>", jpn: "20ポンドです。現金とカードのどちらでお支払いになりますか？" },
+            { speaker: "A", eng: "I <i class='grammar-target'>would like to pay</i> by card. <span class='swappable'>What time does the train leave?</span>", jpn: "カードで支払いたいです。電車は何時に出発しますか？" },
             { speaker: "B", eng: "The next train leaves at 3 PM from platform 2.", jpn: "次の電車は午後3時に2番線から出発します。" }
         ],
         dialogueStructure: [
-            "Greet + State your destination <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(挨拶 ＋ 目的地を伝える)</span>",
-            "> Acknowledge + Ask ticket type <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 切符の種類を尋ねる)</span>",
-            "Choose ticket type + Ask price <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(切符の種類を選ぶ ＋ 値段を尋ねる)</span>",
-            "> State price <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(値段を伝える)</span>",
-            "Hand over money + Ask departure time <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(お金を渡す ＋ 出発時間を尋ねる)</span>",
+            "Greet + State what you want to do (would like to + verb) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(挨拶 ＋ したいことを伝える)</span>",
+            "> Acknowledge + Offer ticket options (Would you like + noun) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(了解する ＋ 切符の種類を尋ねる)</span>",
+            "Request specific ticket (would like + noun) + Ask price <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(希望の切符を伝える ＋ 値段を尋ねる)</span>",
+            "> State price + Ask payment preference (Would you like to + verb) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(値段を伝える ＋ 支払い方法を尋ねる)</span>",
+            "State payment preference + Ask departure time <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(支払い方法を伝える ＋ 出発時間を尋ねる)</span>",
             "> State departure time and platform <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(出発時間とプラットホームを伝える)</span>"
         ],
         expressions: [
-            { 
-                category: "1. Stating your destination (目的地の伝え方)", 
+            {
+                category: "1. Asking about departure times (出発時間の尋ね方)", 
                 options: [
-                    { eng: "I would like to buy a ticket to London.", jpn: "ロンドン行きの切符を買いたいです。" }, 
-                    { eng: "A ticket to Manchester, please.", jpn: "マンチェスターまでの切符をお願いします。" }, 
-                    { eng: "Two tickets to York, please.", jpn: "ヨークまでの切符を2枚お願いします。" }
+                    { eng: "What time does the train leave?", jpn: "電車は何時に出発しますか？" }, 
+                    { eng: "When does the next train depart?", jpn: "次の電車はいつ出発しますか？" }, 
+                    { eng: "Could you tell me what time the train leaves?", jpn: "電車が何時に出発するか教えていただけますか？" }
+                ] 
+            
+            },
+           { 
+                category: "2. Stating the price (値段の伝え方)", 
+                options: [
+                                       { eng: "That comes to twenty pounds.", jpn: "合計で20ポンドになります。" }, 
+                    { eng: "The total is twenty pounds.", jpn: "合計は20ポンドです。" },
+                    { eng: "That will be twenty pounds, please.", jpn: "お会計は20ポンドになります。" }
                 ] 
             },
-            { 
-                category: "2. Choosing a ticket type (切符の種類の指定)", 
-                options: [
-                    { eng: "One-way, please.", jpn: "片道でお願いします。" }, 
-                    { eng: "Round-trip, please.", jpn: "往復でお願いします。" }, 
-                    { eng: "One adult and one child, please.", jpn: "大人1枚と子供1枚をお願いします。" }
-                ] 
-            }
         ],
         grammar: {
-            point: "I would like to + Verb - 〜したいのですが（丁寧な希望）",
-            explanation: "We use 'I would like to' followed by a base verb to politely say what we want to do. It is much more polite than 'I want to'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「〜したい」という自分の希望を人に伝える時、友達同士なら『I want to...』を使いますが、お店の店員さんや初対面の人に対しては、より丁寧な『I would like to...』を使います。『would like to』の後には必ず動詞の原形（buy, pay, sit など）が続きます。「I would like to buy a ticket（切符を買いたいのですが）」のように、窓口での購入やレストランでの注文など、サービスをお願いする場面で不可欠な大人の表現です。I'd like to と短縮することもできます。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the polite request: 'I <u>would like to buy</u> a ticket'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：丁寧な依頼『I <u>would like to buy</u> a ticket』に注目してください。)</span>",
+            point: "would like + Noun / would like to + Verb - 丁寧な希望・依頼",
+            explanation: "'Would like' is a polite way to say 'want'. Use <strong>would like + Noun</strong> when asking for a thing (e.g., <em>a ticket</em>), and <strong>would like to + Verb</strong> when saying what you want to do (e.g., <em>to buy</em>). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「〜が欲しい」「〜したい」と丁寧に伝える表現です。『want』よりもずっと丁寧で、駅の窓口やお店での注文に欠かせません。後ろに<strong>名詞</strong>を続ける場合（I would like a ticket. ＝ 切符を1枚いただきたいのですが）は <strong>to をつけず</strong>、後ろに<strong>動詞の原形</strong>を続ける場合（I would like to buy a ticket. ＝ 切符を買いたいのですが）は <strong>to をつける</strong>のがポイントです。質問するときは「Would you like...?（〜はいかがですか／〜なさいますか？）」の形にします。）</span>",
+            inDialogue: "<strong>Usage in Dialogue:</strong> Compare <strong>noun</strong> vs. <strong>verb</strong>: 'I <u>would like a one-way ticket</u>' (noun) vs. 'I <u>would like to buy</u> a ticket' (to + verb). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：名詞と動詞の使い分けに注目してください。『I <u>would like a one-way ticket</u>（名詞）』と『I <u>would like to buy</u> a ticket（to＋動詞）』)</span>",
             examples: [
-                { eng: "I would like to buy two tickets.", jpn: "切符を2枚買いたいのですが。" },
-                { eng: "I would like to pay by credit card.", jpn: "クレジットカードで支払いたいのですが。" },
-                { eng: "We would like to sit together.", jpn: "私たちは一緒に座りたいのですが。" }
+                { eng: "I would like a round-trip ticket. (Noun)", jpn: "往復切符をお願いします。（名詞）" },
+                { eng: "I would like to reserve a seat. (to + Verb)", jpn: "座席を予約したいのですが。（to ＋ 動詞）" },
+                { eng: "Would you like a receipt? (Question + Noun)", jpn: "レシートは必要ですか？（疑問文 ＋ 名詞）" },
+                { eng: "Would you like to pay by cash? (Question + to + Verb)", jpn: "現金でお支払いになりますか？（疑問文 ＋ to ＋ 動詞）" }
             ]
         },
         grammarPracticeExample: { 
-            prompt: "I / buy / a ticket to London", 
+            prompt: "I / buy / a ticket to London (to + verb)", 
             target: "I would like to buy a ticket to London." 
         },
         grammarPractice: [
-            { prompt: "I / pay / by cash" },
-            { prompt: "We / sit / near the window" },
-            { prompt: "She / order / a coffee" },
-            { prompt: "They / check in / to the hotel" },
-            { prompt: "I / go / to the airport" }
+            { prompt: "I / a one-way ticket (noun)" },
+            { prompt: "I / pay / by cash (to + verb)" },
+            { prompt: "We / two child tickets (noun)" },
+            { prompt: "She / sit / near the window (to + verb)" },
+            { prompt: "You / a receipt? (question + noun)" }
         ],
         clickingGames: [
             { prompt: "ロンドン行きの切符を買いたいです。", target: "I would like to buy a ticket to London.", words: ["I", "would", "like", "to", "buy", "a", "ticket", "to", "London."] },
-            { prompt: "片道ですか、それとも往復ですか？", target: "One-way or round-trip?", words: ["One-way", "or", "round-trip?"] },
-            { prompt: "電車は何時に出発しますか？", target: "What time does the train leave?", words: ["What", "time", "does", "the", "train", "leave?"] },
-            { prompt: "次の電車は2番線から出発します。", target: "The next train leaves from platform 2.", words: ["The", "next", "train", "leaves", "from", "platform", "2."] },
-            { prompt: "大人1枚と子供1枚をお願いします。", target: "One adult and one child, please.", words: ["One", "adult", "and", "one", "child,", "please."] }
+            { prompt: "片道切符をお願いします。", target: "I would like a one-way ticket, please.", words: ["I", "would", "like", "a", "one-way", "ticket,", "please."] },
+            { prompt: "カードで支払いたいです。", target: "I would like to pay by card.", words: ["I", "would", "like", "to", "pay", "by", "card."] },
+            { prompt: "片道と往復のどちらになさいますか？", target: "Would you like a one-way or round-trip ticket?", words: ["Would", "you", "like", "a", "one-way", "or", "round-trip", "ticket?"] },
+            { prompt: "次の電車は2番線から出発します。", target: "The next train leaves from platform 2.", words: ["The", "next", "train", "leaves", "from", "platform", "2."] }
         ],
         dropdownGames: [
-            { before: "I would like", options: ["to buy", "buy", "buying"], answer: "to buy", after: " a ticket." },
-            { before: "A ticket", options: ["for", "to", "at"], answer: "to", after: " Manchester, please." },
-            { before: "Is that one-way or", options: ["round-trip", "two-way", "circle"], answer: "round-trip", after: "?" },
-            { before: "How", options: ["many", "much", "cost"], answer: "much", after: " is it?" },
-            { before: "What time does the train", options: ["leave", "leaves", "leaving"], answer: "leave", after: "?" }
+            { before: "I would like", options: ["to buy", "buy", "a buy"], answer: "to buy", after: " a ticket to London." },
+            { before: "I would like", options: ["a round-trip ticket", "to a round-trip ticket", "buying a round-trip ticket"], answer: "a round-trip ticket", after: ", please." },
+            { before: "Would you like", options: ["to pay", "pay", "a pay"], answer: "to pay", after: " by cash or card?" },
+            { before: "We would like", options: ["two adult tickets", "to two adult tickets", "buying two adult tickets"], answer: "two adult tickets", after: "." },
+            { before: "She would like", options: ["to sit", "sit", "a sit"], answer: "to sit", after: " on the express train." }
         ],
         roleplay: {
-            a: "You are at a train station. Go to the ticket window and ask to buy a round-trip ticket to a city you choose. Ask how much it is and what platform it leaves from. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは駅にいます。窓口に行き、自分で選んだ都市までの往復切符を買いたいと伝えてください。いくらか、そして何番線から出発するか尋ねてください。)</span>",
-            b: "You are the ticket agent. Ask if they want a one-way or round-trip ticket, tell them the price, and give them the platform number. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(駅員役です。片道か往復か尋ね、値段を伝え、プラットホームの番号を教えてください。)</span>"
+            a: "You are at a train station. Buy a ticket to your destination. Answer the staff member's questions politely. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたは駅にいます。目的地までの切符を購入してください。係員の質問には丁寧に答えてください。)</span>",
+            b: "You are the ticket agent. Ask where they would like to go, what kind of ticket they would like and how they would like to pay. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(あなたはチケット販売員です。お客様に行きたい場所、希望するチケットの種類、そしてお支払い方法を尋ねてください。)</span>"
         },
-        homework: {
+       homework: {
             vocab: [
                 { eng: "Subway", jpn: "地下鉄", exEng: "I take the subway.", exJpn: "私は地下鉄に乗ります。" },
                 { eng: "Bus", jpn: "バス", exEng: "The bus is late.", exJpn: "バスが遅れています。" },
@@ -4120,45 +4168,56 @@ grammar: {
             { eng: "Play", jpn: "遊ぶ / する", exEng: "Play tennis.", exJpn: "テニスをする。" },
             { eng: "Make", jpn: "作る", exEng: "Make a cake.", exJpn: "ケーキを作る。" },
             { eng: "Like", jpn: "好き", exEng: "I like you.", exJpn: "私はあなたが好きです。" }
-        ],
+  ],
         dialogue: [
             { speaker: "A", eng: "<span class='swappable'>What do you do in your free time?</span>", jpn: "自由な時間には何をしていますか？" },
-            { speaker: "B", eng: "I <i class='grammar-target'>like playing</i> tennis. <span class='swappable'>How about you?</span>", jpn: "私はテニスをするのが好きです。あなたはどうですか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>like playing</i> tennis. How about you?</span>", jpn: "私はテニスをするのが好きです。あなたはどうですか？" },
             { speaker: "A", eng: "I <i class='grammar-target'>like reading</i> books. Do you <i class='grammar-target'>like reading</i>?", jpn: "私は本を読むのが好きです。あなたは読書が好きですか？" },
-            { speaker: "B", eng: "No, not really. I prefer watching movies.", jpn: "いいえ、それほどでもないです。私は映画を見る方が好きです。" }
+            { speaker: "B", eng: "<span class='swappable'>No, not really. I prefer watching movies.</span>", jpn: "いいえ、それほどでもないです。私は映画を見る方が好きです。" },
+            { speaker: "A", eng: "What kind of movies do you <i class='grammar-target'>like watching</i>?", jpn: "どんな映画を見るのが好きですか？" },
+            { speaker: "B", eng: "I enjoy <i class='grammar-target'>watching</i> comedies.", jpn: "コメディを見るのが好きです。" },
+            { speaker: "A", eng: "That sounds nice! Do you <i class='grammar-target'>like cooking</i> too?", jpn: "いいですね！あなたも料理をするのが好きですか？" },
+            { speaker: "B", eng: "Not really, I'm bad at it, so I <i class='grammar-target'>like eating</i> out instead.", jpn: "あまり好きじゃないんです、苦手なので、代わりに外食するのが好きです。" }
         ],
         dialogueStructure: [
             "Ask about hobbies <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(趣味について尋ねる)</span>",
             "> State your hobby + Ask the other person <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(自分の趣味を伝える ＋ 相手に尋ねる)</span>",
             "State your hobby + Ask about specific interest <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(自分の趣味を伝える ＋ 特定の興味について尋ねる)</span>",
-            "> Answer softly + State preference <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(やんわりと答える ＋ 好みを伝える)</span>"
+            "> Answer softly + State preference <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(やんわりと答える ＋ 好みを伝える)</span>",
+            "Ask for specific details <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(詳しいジャンル・内容を尋ねる)</span>",
+            "> Share favorite genre  <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(好きなジャンルを伝える </span>",
+            "React positively + Ask a follow-up question <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(好意的に反応する ＋ 関連する質問をする)</span>",
+            "> Give a reason + State an alternative habit <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(理由を述べる ＋ 代わりの習慣・好みを伝える)</span>"
         ],
         expressions: [
             { 
                 category: "1. Asking about hobbies (趣味の尋ね方)", 
                 options: [
                     { eng: "What do you do in your free time?", jpn: "自由な時間には何をしていますか？" }, 
-                    { eng: "What are your hobbies?", jpn: "あなたの趣味は何ですか？" }, 
-                    { eng: "What do you like to do?", jpn: "あなたは何をするのが好きですか？" }
+                                       { eng: "What do you like to do?", jpn: "あなたは何をするのが好きですか？" },
+                    { eng: "How do you usually spend your weekends?", jpn: "普段、週末はどのように過ごしていますか？" }
                 ] 
             },
+       
             { 
-                category: "2. Asking the other person (相手に尋ね返す)", 
+                category: "2. Softly declining or stating preference (やんわり否定・好みの提示)", 
                 options: [
-                    { eng: "How about you?", jpn: "あなたはどうですか？" }, 
-                    { eng: "And you?", jpn: "あなたは？" }, 
-                    { eng: "What about you?", jpn: "あなたについてはどうですか？" }
+                    { eng: "No, not really. I prefer watching movies.", jpn: "いいえ、それほどでもないです。映画を見る方が好きです。" },
+                    { eng: "Not so much. I'm more into music.", jpn: "あまりそうでもないです。どちらかというと音楽の方が好きです。" },
+                    { eng: "I don't mind it, but I like going out more.", jpn: "嫌いではないですが、外出する方が好きです。" }
                 ] 
             }
         ],
-        grammar: {
+grammar: {
             point: "Like + Verb-ing (Gerunds) - 〜するのが好き (動名詞)",
-            explanation: "When we talk about activities we enjoy, we often use 'like' followed by a verb with '-ing' (a gerund). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（趣味や普段から楽しんでいる活動について話す時、英語では「like（好き）」の直後に動詞をそのまま置くことはできません（× I like play tennis）。動詞を名詞の形に変える必要があり、一番よく使われるのが動詞に「-ing」をつけた「動名詞」です。「play（する）」を「playing（すること）」に変えることで、「I like playing tennis（私はテニスをすることが好きです）」という正しい文になります。like 以外にも、love（大好き）、enjoy（楽しむ）、hate（嫌い）といった感情を表す動詞の後には、この -ing 形がよく続きます。）</span>",
-            inDialogue: "<strong>Usage in Dialogue:</strong> Notice the '-ing' words after like: 'I like <u>playing</u> tennis' and 'I like <u>reading</u> books.' <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：likeの後の『-ing』がつく単語、『like <u>playing</u>』や『like <u>reading</u>』に注目してください。)</span>",
+            explanation: "Use 'like + verb-ing' (a gerund) to talk about activities you enjoy or do regularly, rather than putting two base verbs together (× I like play tennis). Use 'likes' after he/she/it or singular names, keep '-ing' unchanged in questions and negatives, and note that verbs like 'enjoy' take '-ing' (× enjoy to watch). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（普段楽しんでいる活動は「like + 動詞の-ing形（動名詞）」で表します（× I like play tennis）。主語が he/she/it や単数の時は「likes」になり、疑問文・否定文でも後ろの-ing形は変わりません。enjoy なども-ing形をとります（× enjoy to watch）。<br><br>主な動詞の例：<br>• like — 好き（例：like reading）<br>• love — 大好き（例：love cooking）<br>• enjoy — 楽しむ（例：enjoy watching movies）<br>• prefer — 〜の方が好き（例：prefer walking）<br>• dislike — 嫌う／好きではない（例：dislike waiting）<br>• hate — 嫌い／とても嫌だ（例：hate waking up early）<br>• can't stand — 我慢できない／大嫌いだ（例：can't stand commuting）</span>",
+            inDialogue: "<strong>Usage in Dialogue:</strong> Key patterns in the conversation include 'like <u>playing</u>', 'Do you like <u>reading</u>?', 'like <u>watching</u>', 'enjoy <u>watching</u>', 'likes <u>cooking</u>', and 'like <u>eating</u> out'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（会話では『like <u>playing</u>』『Do you like <u>reading</u>?』『like <u>watching</u>』『enjoy <u>watching</u>』『likes <u>cooking</u>』『like <u>eating</u> out』のように使われています。）</span>",
             examples: [
                 { eng: "I like cooking dinner.", jpn: "私は夕食を作るのが好きです。" },
                 { eng: "Do you like listening to music?", jpn: "あなたは音楽を聴くのが好きですか？" },
-                { eng: "He likes watching baseball.", jpn: "彼は野球を見るのが好きです。" }
+                { eng: "He likes watching baseball.", jpn: "彼は野球を見るのが好きです。" },
+                { eng: "She doesn't like getting up early.", jpn: "彼女は早起きするのが好きではありません。" },
+                { eng: "We enjoy swimming in the summer.", jpn: "私たちは夏に泳ぐことを楽しみます。" }
             ]
         },
         grammarPracticeExample: { 
@@ -4245,40 +4304,43 @@ grammar: {
             { eng: "Run", jpn: "走る", exEng: "He is running.", exJpn: "彼は走っています。" },
             { eng: "Sleep", jpn: "眠る", exEng: "The baby is sleeping.", exJpn: "赤ちゃんは眠っています。" },
             { eng: "Busy", jpn: "忙しい", exEng: "I am busy now.", exJpn: "私は今忙しいです。" }
-        ],
+],
         dialogue: [
-            { speaker: "A", eng: "Hi David. <span class='swappable'><i class='grammar-target'>What are</i> you <i class='grammar-target'>doing</i> right now?</span>", jpn: "こんにちはデビッド。今何をしているの？" },
-            { speaker: "B", eng: "Hi Sarah. <span class='swappable'>I <i class='grammar-target'>am cooking</i> dinner.</span> Are you busy?", jpn: "やあサラ。夕食を作っているところだよ。忙しい？" },
-            { speaker: "A", eng: "No, I <i class='grammar-target'>am</i> not <i class='grammar-target'>doing</i> anything special. I <i class='grammar-target'>am watching</i> TV.", jpn: "ううん、特に何もしていないよ。テレビを見ているところ。" },
-            { speaker: "B", eng: "Where is John? <i class='grammar-target'>Is</i> he <i class='grammar-target'>studying</i>?", jpn: "ジョンはどこ？彼は勉強しているの？" },
-            { speaker: "A", eng: "No, he <i class='grammar-target'>is sleeping</i> on the sofa.", jpn: "ううん、彼はソファで寝ているよ。" }
-        ],
+            { speaker: "A", eng: "<span class='swappable'>Thanks for the tour! </span><i class='grammar-target'>What are</i> people <i class='grammar-target'>doing</i> over there?</span>", jpn: "案内ありがとう！あちらではみんな何をしているの？" },
+            { speaker: "B", eng: "So, over there in Room 1, that's Kenji. He <i class='grammar-target'>is giving</i> a presentation.</span>", jpn: "さて、あそこの1号室にいるのがケンジです。今、プレゼンテーションをしています。" },
+            { speaker: "A", eng: "I see. What about Room 2? Who's that?", jpn: "なるほど。2号室はどうですか？あそこには誰がいますか？" },
+            { speaker: "B", eng: "That's Alice. She <i class='grammar-target'>is meeting</i> with some clients <span class='swappable'>now.</span>", jpn: "あれがアリスです。今クライアントと打ち合わせをしています。" },
+            { speaker: "A", eng: "And Room 3? <i class='grammar-target'>Are</i> they <i class='grammar-target'>doing</i> training?", jpn: "3号室は？研修をしているの？" },
+            { speaker: "B", eng: "Yes, that's your new team. They <i class='grammar-target'>are doing</i> some training there.", jpn: "はい、それがあなたの新しいチームです。そこで研修をしています。" },
+             ],
         dialogueStructure: [
-            "Greet + Ask what someone is doing <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(挨拶 ＋ 何をしているか尋ねる)</span>",
-            "> State current action + Ask if busy <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(現在のアクションを伝える ＋ 忙しいか尋ねる)</span>",
-            "Deny being busy + State current action <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(忙しくないと否定する ＋ 現在のアクションを伝える)</span>",
-            "> Ask where a third person is + Guess action <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(第三者がどこにいるか尋ねる ＋ アクションを推測する)</span>",
-            "Deny guess + State third person's actual action <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(推測を否定する ＋ 第三者の実際のアクションを伝える)</span>"
+            "Thank for tour + Ask what people are doing <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(案内へのお礼 ＋ 何をしているか尋ねる)</span>",
+            "> Introduce person in Location 1 + Describe action (Kenji's presentation in Room 1) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(1つ目の場所の人物を紹介 ＋ 行動を伝える：1号室でケンジがプレゼン中)</span>",
+            "Acknowledge + Ask about Location 2 and who is there <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(相づち ＋ 2つ目の場所の様子とそこにいる人を尋ねる)</span>",
+            "> Identify person in Location 2 + Describe current action (Alice's client meeting in Room 2) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(2つ目の場所の人物を伝える ＋ 現在の行動を説明する：2号室でアリスが打ち合わせ中)</span>",
+            "Ask about Location 3 + Check action with a yes/no question <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(3つ目の場所について尋ねる ＋ Yes/No疑問文で行動を確認する)</span>",
+            "> Confirm + Identify group + Describe action (new team's training in Room 3) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(肯定 ＋ グループを紹介 ＋ 行動を伝える：3号室で新しいチームが研修中)</span>",
+           
         ],
-        expressions: [
+       expressions: [
             { 
-                category: "1. Asking current actions (今何をしているか尋ねる)", 
+                category: "1. Saying thankyou (お礼の言い方)", 
                 options: [
-                    { eng: "What are you doing right now?", jpn: "今何をしているの？" }, 
-                    { eng: "What are you doing today?", jpn: "今日は何をしているの？" }, 
-                    { eng: "Are you busy right now?", jpn: "今忙しいですか？" }
+                    { eng: "Thanks for the tour!", jpn: "案内ありがとう！" }, 
+                    { eng: "Thank you for showing me around!", jpn: "案内してくれてありがとうございます！" }, 
+                                     { eng: "Thanks for taking the time to show me around!", jpn: "時間をとって案内してくれてありがとう！" }
                 ] 
             },
             { 
-                category: "2. Stating current actions (今していることを伝える)", 
+                category: "2. Different ways to say \"now\" (「今」を表す別の言い方)", 
                 options: [
-                    { eng: "I am cooking dinner.", jpn: "夕食を作っているところです。" }, 
-                    { eng: "I am studying English.", jpn: "英語を勉強しているところです。" }, 
-                    { eng: "I am working at the office.", jpn: "オフィスで働いているところです。" }
+                    { eng: "At the moment", jpn: "今のところ / 現時点では" }, 
+                    { eng: "Right now", jpn: "今すぐ / たった今" }, 
+                    { eng: "Currently", jpn: "現在 / 今は" },
+                  
                 ] 
             }
-        ],
-        grammar: {
+        ],       grammar: {
             point: "Present Continuous (am/is/are + verb-ing) - 現在進行形",
             explanation: "We use the present continuous to talk about actions that are happening right now, at this exact moment. We make it by combining a 'be' verb (am, is, are) with an '-ing' verb. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（「今まさに〜しているところです」と、話しているその瞬間に進行中の動作を伝えるには、「現在進行形」を使います。作り方は【主語 ＋ be動詞（am/is/are）＋ 動詞の -ing形】です。例えば、「I work（私は普段働きます）」という現在の習慣を表す文を、「I <strong>am</strong> work<strong>ing</strong>（私は今働いているところです）」という進行形に変えることができます。電話で相手が今何をしているか尋ねたり、現在の状況を説明したりする時に大活躍する文法です。）</span>",
             inDialogue: "<strong>Usage in Dialogue:</strong> Notice the 'be' verb + '-ing' combinations: 'What <u>are</u> you <u>doing</u>', 'I <u>am cooking</u>', and 'he <u>is sleeping</u>'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『What <u>are</u> you <u>doing</u>』『I <u>am cooking</u>』『he <u>is sleeping</u>』といった、be動詞 ＋ -ing の組み合わせに注目してください。)</span>",
@@ -4313,9 +4375,9 @@ grammar: {
             { before: "", options: ["Is", "Are", "Do"], answer: "Is", after: " she eating lunch?" },
             { before: "They", options: ["are", "is", "am"], answer: "are", after: " playing a game." }
         ],
-        roleplay: {
-            a: "Call your partner. Ask what they are doing right now. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに電話をかけます。彼らが今何をしているか尋ねてください。)</span>",
-            b: "Answer the phone. Tell your partner you are doing a hobby (e.g., cooking, watching TV, playing a game). <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(電話に出てください。趣味（料理、テレビを見る、ゲームをするなど）をしているところだと伝えてください。)</span>"
+roleplay: {
+            a: "Ask your partner for a quick tour of the office and ask what people are doing in different areas right now (e.g., 'What is everyone doing over there?'). <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに簡単なオフィス案内をお願いし、今いろいろな場所でみんなが何をしているか尋ねてください。)</span>",
+            b: "Give a tour of your office and explain what is happening in three different places using the present continuous (e.g., meeting room, desks/work area, break area/kitchen). <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(オフィスを案内しながら、現在進行形を使って3つの異なる場所（会議室、デスクエリア、休憩スペースやキッチンなど）で今起きていることを説明してください。)</span>"
         },
         homework: {
             vocab: [
@@ -4374,11 +4436,11 @@ grammar: {
             { eng: "Weather", jpn: "天気", exEng: "The weather was bad.", exJpn: "天気は悪かったです。" }
         ],
         dialogue: [
-            { speaker: "A", eng: "<span class='swappable'><i class='grammar-target'>Where were</i> you yesterday?</span>", jpn: "昨日はどこにいましたか？" },
-            { speaker: "B", eng: "<span class='swappable'>I <i class='grammar-target'>was</i> at home all day.</span> I <i class='grammar-target'>was</i> very tired.", jpn: "一日中家にいました。とても疲れていました。" },
+            { speaker: "A", eng: "<i class='grammar-target'>Where were</i> you yesterday?</span>", jpn: "昨日はどこにいましたか？" },
+            { speaker: "B", eng: "I <i class='grammar-target'>was</i> at home all day.</span> <span class='swappable'>I <i class='grammar-target'>was</i> very tired.</span>", jpn: "一日中家にいました。とても疲れていました。" },
             { speaker: "A", eng: "Really? <i class='grammar-target'>Was</i> it a busy week?", jpn: "本当に？忙しい一週間でしたか？" },
             { speaker: "B", eng: "Yes, it <i class='grammar-target'>was</i>. <i class='grammar-target'>Where were</i> you?", jpn: "はい、そうでした。あなたはどこにいましたか？" },
-            { speaker: "A", eng: "I <i class='grammar-target'>was</i> at a party with Mike. It <i class='grammar-target'>was</i> fun.", jpn: "マイクとパーティーにいました。楽しかったです。" },
+            { speaker: "A", eng: "I <i class='grammar-target'>was</i> at a party with Mike. <span class='swappable'>It <i class='grammar-target'>was</i> fun.</span>", jpn: "マイクとパーティーにいました。楽しかったです。" },
             { speaker: "B", eng: "Oh, that sounds nice. <i class='grammar-target'>Were</i> there many people?", jpn: "ああ、それはいいですね。人はたくさんいましたか？" }
         ],
         dialogueStructure: [
@@ -4389,30 +4451,33 @@ grammar: {
             "State past location + Describe the event <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(過去の居場所を伝える ＋ イベントの感想を伝える)</span>",
             "> React + Ask about existence (were there) <br><span class='jpn-text' style='font-size:0.85rem; color:var(--text-light); font-weight:normal;'>(反応する ＋ 存在（〜はいましたか）について尋ねる)</span>"
         ],
-        expressions: [
+ expressions: [
             { 
-                category: "1. Asking about past locations (過去の居場所を尋ねる)", 
+                category: "1. How to say something was fun (何かが楽しかったと言う表現)", 
                 options: [
-                    { eng: "Where were you yesterday?", jpn: "昨日はどこにいましたか？" }, 
-                    { eng: "Where were you last night?", jpn: "昨夜はどこにいましたか？" }, 
-                    { eng: "Were you at home?", jpn: "家にいましたか？" }
+                    { eng: "I had a good time.", jpn: "楽しかったよ。" }, 
+                    { eng: "It was a lot of fun.", jpn: "とても楽しかったです。" }, 
+                    { eng: "It was great.", jpn: "最高でした / 楽しかったです。" }
                 ] 
             },
             { 
-                category: "2. Stating past locations/feelings (過去の居場所や感情を伝える)", 
+                category: "2. How to say you were tired (疲れていたと言う表現)", 
                 options: [
-                    { eng: "I was at home all day.", jpn: "一日中家にいました。" }, 
-                    { eng: "I was at work.", jpn: "仕事にいました。" }, 
-                    { eng: "I was very sick.", jpn: "とても具合が悪かったです。" }
+                 
+                    { eng: "I was really tired.", jpn: "本当に疲れていました。" }, 
+                    { eng: "I was exhausted.", jpn: "へとへとでした。" },
+                    { eng: "I was so tired yesterday.", jpn: "昨日はとても疲れていました。" }
                 ] 
             }
         ],
-        grammar: {
+grammar: {
             point: "Past Simple 'To Be' (was / were) - be動詞の過去形",
-            explanation: "To talk about the past using the 'be' verb, we change 'am/is' to <strong>was</strong>, and 'are' to <strong>were</strong>. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（過去の場所（「〜にいました」）、過去の感情や状態（「疲れました」「楽しかったです」）について話すときは、be動詞を過去形に変化させます。「am」と「is」の過去形は <strong>was</strong> に、「are」の過去形は <strong>were</strong> になります。疑問文を作る時は、現在形と同じように was や were を文の先頭に持ってきます（例：Were you busy?）。「昨日はどこにいたの？」「パーティーはどうだった？」といった過去の出来事を振り返る会話のベースとなる重要な文法です。）</span>",
+            explanation: "To talk about the past using the 'be' verb, we change 'am/is' to <strong>was</strong>, and 'are' to <strong>were</strong>. After 'was' or 'were', we can use a <strong>prepositional phrase</strong> to state a place (e.g., <em>I was in Tokyo</em>), an <strong>adjective</strong> to state a feeling or condition (e.g., <em>I was cold</em>), or a <strong>noun</strong> to state who or what someone/something was (e.g., <em>I was a teacher</em>). <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>（過去の場所（「〜にいました」）、過去の感情や状態（「疲れました」「楽しかったです」）、過去の身分や職業（「〜でした」）について話すときは、be動詞を過去形に変化させます。「am」と「is」の過去形は <strong>was</strong> に、「are」の過去形は <strong>were</strong> になります。後ろには、場所を表す<strong>前置詞句</strong>（例：<em>I was in Tokyo</em>＝東京にいました）、状態・感情を表す<strong>形容詞</strong>（例：<em>I was cold</em>＝寒かったです）、身分・職業などを表す<strong>名詞</strong>（例：<em>I was a teacher</em>＝先生でした）を続けることができます。疑問文を作る時は、現在形と同じように was や were を文の先頭に持ってきます（例：Were you busy?）。「昨日はどこにいたの？」「パーティーはどうだった？」といった過去の出来事を振り返る会話のベースとなる重要な文法です。）</span>",
             inDialogue: "<strong>Usage in Dialogue:</strong> Notice the past forms: 'Where <u>were</u> you', 'I <u>was</u> at home', and 'It <u>was</u> fun'. <br><span class='jpn-text' style='font-size:0.9rem; color:var(--text-light);'>(会話での使い方：『Where <u>were</u> you』『I <u>was</u> at home』『It <u>was</u> fun』といった過去形に注目してください。)</span>",
             examples: [
-                { eng: "I was sick yesterday.", jpn: "私は昨日病気でした。" },
+                { eng: "I was in Tokyo.", jpn: "私は東京にいました。" },
+                { eng: "I was cold.", jpn: "私は寒かったです。" },
+                { eng: "I was a teacher.", jpn: "私は先生でした。" },
                 { eng: "They were not at school.", jpn: "彼らは学校にいませんでした。" },
                 { eng: "Was the movie good?", jpn: "映画は良かったですか？" }
             ]
@@ -4442,9 +4507,9 @@ grammar: {
             { before: "They", options: ["were", "was", "are"], answer: "were", after: " very late to the meeting." },
             { before: "She", options: ["was", "were", "is"], answer: "was", after: " sick last week." }
         ],
-        roleplay: {
-            a: "Ask your partner where they were yesterday and how they felt. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに昨日はどこにいたか、そして気分はどうだったか尋ねてください。)</span>",
-            b: "Answer your partner. Say you were at a specific place and describe if it was fun, boring, or if you were tired. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーに答えてください。特定の場所にいたことを伝え、それが楽しかったか、退屈だったか、あるいは疲れたかを説明してください。)</span>"
+roleplay: {
+            a: "Find out where your partner was yesterday, and ask them for details about the event (e.g., who was there, what happened, or how it was). <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(パートナーが昨日どこにいたかを突き止め、その出来事やイベントについての詳しい情報（誰がいたか、何が起きたか、どうだったかなど）を尋ねてください。)</span>",
+            b: "Answer your partner about where you were yesterday and share details about the event or your experience there. <br><span class='jpn-text' style='color:var(--text-light); font-size:0.9rem;'>(昨日どこにいたかパートナーに答え、その出来事やそこでの体験についての詳しい情報を伝えてください。)</span>"
         },
         homework: {
             vocab: [
